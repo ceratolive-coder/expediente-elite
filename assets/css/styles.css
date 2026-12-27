@@ -1880,8 +1880,14 @@ strong {
   }
 
   .split--cover .cover-wrap {
-    width: min(100%, 340px);
-    margin-bottom: 0.6rem;
+    order: 2;
+    width: min(100%, 300px);
+    margin-top: 0.8rem;
+    margin-bottom: 0;
+  }
+
+  .split--cover > div:last-child {
+    order: 1;
   }
 
   .split--media .video-card,
