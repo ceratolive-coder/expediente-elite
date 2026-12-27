@@ -3,10 +3,12 @@
 Sitio estático completo (HTML + CSS + JS, **sin build, sin frameworks, sin
 dependencias externas**) según `FASE_02_BRIEF.md` §2, §3 y §5.
 
-- **Estado:** primera versión completa. Páginas, enlaces, formularios y rutas
-  relativas validados. Faltan las piezas que dependen del lead (PDF del Códice,
-  portada final, URL del video, activación de FormSubmit, CNAME/DNS). Ver
-  [checklist](#5-pendientes-y-checklist-de-actualización).
+- **Estado (27-dic-2026):** versión final publicada en GitHub Pages. Ya están el
+  **PDF final del Códice** (`web/codice.pdf`), la **portada final**, el **CNAME**
+  y el dominio configurado en GitHub. Pendientes: propagación del CNAME/DNS y
+  HTTPS, URL del video (aún no subido), activación/verificación de FormSubmit y
+  revisión legal. Ver [checklist](#5-pendientes-y-checklist-de-actualización) y
+  [`../LANZAMIENTO_FASE_02.md`](../LANZAMIENTO_FASE_02.md).
 - **Preview local:** ver [§4](#4-previsualizar-en-local).
 - **Gasto:** US$0. Sin fuentes externas, librerías, cookies, analítica ni
   rastreo. Las únicas llamadas externas son los enlaces a YouTube/leart.group y
@@ -30,9 +32,11 @@ dependencias externas**) según `FASE_02_BRIEF.md` §2, §3 y §5.
 | `sitemap.xml` | 6 URLs indexables (home, Códice, herramientas, servicios, expedientes, privacidad) |
 | `assets/css/styles.css` | Toda la hoja de estilos (≈ 38 KB) |
 | `assets/js/site.js` | Mejoras progresivas: actualización de enlaces al video + envío/fallback del formulario (≈ 7 KB) |
-| `assets/img/` | Imágenes propias y optimizadas + portada provisional + OG + SVGs. Inventario y reemplazos en [`assets/img/LEEME.md`](assets/img/LEEME.md) |
+| `assets/img/` | Imágenes propias optimizadas + portada final + OG + SVGs. Inventario y reemplazos en [`assets/img/LEEME.md`](assets/img/LEEME.md) |
 | `README.md` | Este documento |
-| **Falta (lead)** | `codice.pdf` en la raíz de `web/` (el botón ya apunta ahí); `CNAME` (no debe existir todavía) |
+| `codice.pdf` | PDF final del Códice (10 páginas; 948.304 bytes) |
+| `CNAME` (en la raíz del repo) | `expediente.leart.group`; ya configurado en GitHub Pages |
+| **Pendiente** | CNAME/DNS del usuario; URL del video; activación de FormSubmit; revisión de privacidad |
 
 Tamaño de las páginas: 5–17 KB de HTML cada una. Imágenes: miniatura 135 KB,
 fotograma 120 KB, contact sheet 125 KB, OG 130 KB; la portada provisional del
