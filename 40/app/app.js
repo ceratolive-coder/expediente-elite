@@ -322,9 +322,34 @@
     }
   }
 
+  function renderHomeDiary() {
+    const wrap = document.getElementById("home-diary");
+    if (!wrap) return;
+    const current = currentDay();
+    const day = dayMap.get(current || TOTAL_DAYS);
+    if (!day) {
+      wrap.innerHTML = "";
+      return;
+    }
+    const prompts = Array.isArray(day.diary) ? day.diary : [];
+    wrap.innerHTML = `
+      <article class="home-diary">
+        <div class="home-diary__head">
+          <p class="kicker">DÍA ${String(day.day).padStart(2, "0")} · DIARIO DE ARCHIVO</p>
+          <h3>${escapeHtml(day.title)}</h3>
+        </div>
+        <p class="home-diary__note">Estas son las preguntas de hoy. Se responden dentro del día y se guardan en este dispositivo.</p>
+        <ol class="home-diary__prompts">${prompts.map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ol>
+        <button class="btn btn--ghost btn--small" type="button" id="home-diary-open">Abrir el día y escribir <span class="btn__arrow">↗</span></button>
+      </article>`;
+    const btn = document.getElementById("home-diary-open");
+    if (btn) btn.addEventListener("click", () => openSheet(day.day));
+  }
+
   function renderHome() {
     renderTopbar();
     renderHero();
+    renderHomeDiary();
     renderPhases();
   }
 

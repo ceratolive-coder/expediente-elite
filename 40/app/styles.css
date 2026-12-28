@@ -528,6 +528,13 @@ h3 { font-size: 21px; line-height: 1.15; }
   .toast { bottom: 88px; }
 }
 
+/* Diario en el home */
+.home-diary { display: grid; gap: 12px; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--line); background: linear-gradient(120deg, rgba(232, 182, 84, 0.06), rgba(11, 17, 24, 0.4)); }
+.home-diary__head h3 { margin: 5px 0 0; font-family: var(--serif); font-size: clamp(25px, 3vw, 36px); font-weight: 400; line-height: 1.15; color: var(--paper); }
+.home-diary__note { margin: 0; max-width: 68ch; color: var(--muted); font-size: 13px; }
+.home-diary__prompts { display: grid; gap: 7px; margin: 0; padding-left: 1.25rem; color: var(--paper); font-size: 15px; }
+.home-diary__prompts li::marker { color: var(--gold); font-family: var(--sans); font-size: 12px; font-weight: 700; }
+.home-diary .btn { justify-self: start; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
