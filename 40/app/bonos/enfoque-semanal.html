@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enfoque Semanal · Expediente 40</title>
+  <link rel="stylesheet" href="bonos.css">
+</head>
+<body>
+  <header class="screen-bar">
+    <a class="screen-brand" href="../">
+      <img src="../icons/icon-192.png" alt="">
+      EXPEDIENTE 40
+    </a>
+    <div class="screen-actions">
+      <button class="btn btn--ghost" type="button" id="limpiar">Limpiar</button>
+      <button class="btn" type="button" id="imprimir">Guardar / imprimir</button>
+      <a class="btn btn--ghost" href="../">Volver a la app</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <p class="kicker">BONO · ARCHIVO 40</p>
+    <h1>Enfoque <em>Semanal.</em></h1>
+    <p class="sub">Una revisión corta cada semana. Una sola acción, una sola métrica y un solo foco. No es un diario: es una decisión para la semana siguiente. Se guarda en este dispositivo.</p>
+
+    <div class="weeks" id="weeks">
+      <section class="week">
+        <h2>Semana 01</h2>
+        <p class="dates">Días 1–7 · El Diagnóstico</p>
+        <div class="field"><label for="w1-foco">Foco de la semana</label><textarea id="w1-foco" placeholder="Una sola cosa que quieres ver distinta."></textarea></div>
+        <div class="field"><label for="w1-accion">Acción concreta</label><textarea id="w1-accion" placeholder="Qué vas a hacer y cuándo."></textarea></div>
+        <div class="field"><label for="w1-metrica">Qué vas a medir</label><textarea id="w1-metrica" placeholder="Una señal observable, no una sensación."></textarea></div>
+      </section>
+      <section class="week">
+        <h2>Semana 02</h2>
+        <p class="dates">Días 8–14 · Del diagnóstico al precio</p>
+        <div class="field"><label for="w2-foco">Foco de la semana</label><textarea id="w2-foco" placeholder="Una sola cosa..."></textarea></div>
+        <div class="field"><label for="w2-accion">Acción concreta</label><textarea id="w2-accion" placeholder="Qué vas a hacer y cuándo."></textarea></div>
+        <div class="field"><label for="w2-metrica">Qué vas a medir</label><textarea id="w2-metrica" placeholder="Una señal observable..."></textarea></div>
+      </section>
+      <section class="week">
+        <h2>Semana 03</h2>
+        <p class="dates">Días 15–21 · La conversación de precio</p>
+        <div class="field"><label for="w3-foco">Foco de la semana</label><textarea id="w3-foco" placeholder="Una sola cosa..."></textarea></div>
+        <div class="field"><label for="w3-accion">Acción concreta</label><textarea id="w3-accion" placeholder="Qué vas a hacer y cuándo."></textarea></div>
+        <div class="field"><label for="w3-metrica">Qué vas a medir</label><textarea id="w3-metrica" placeholder="Una señal observable..."></textarea></div>
+      </section>
+      <section class="week">
+        <h2>Semana 04</h2>
+        <p class="dates">Días 22–28 · El acceso</p>
+        <div class="field"><label for="w4-foco">Foco de la semana</label><textarea id="w4-foco" placeholder="Una sola cosa..."></textarea></div>
+        <div class="field"><label for="w4-accion">Acción concreta</label><textarea id="w4-accion" placeholder="Qué vas a hacer y cuándo."></textarea></div>
+        <div class="field"><label for="w4-metrica">Qué vas a medir</label><textarea id="w4-metrica" placeholder="Una señal observable..."></textarea></div>
+      </section>
+      <section class="week">
+        <h2>Semana 05</h2>
+        <p class="dates">Días 29–35 · Pertenencia</p>
+        <div class="field"><label for="w5-foco">Foco de la semana</label><textarea id="w5-foco" placeholder="Una sola cosa..."></textarea></div>
+        <div class="field"><label for="w5-accion">Acción concreta</label><textarea id="w5-accion" placeholder="Qué vas a hacer y cuándo."></textarea></div>
+        <div class="field"><label for="w5-metrica">Qué vas a medir</label><textarea id="w5-metrica" placeholder="Una señal observable..."></textarea></div>
+      </section>
+      <section class="week">
+        <h2>Semana 06</h2>
+        <p class="dates">Días 36–40 · Lanzamiento y cierre</p>
+        <div class="field"><label for="w6-foco">Foco de la semana</label><textarea id="w6-foco" placeholder="Una sola cosa..."></textarea></div>
+        <div class="field"><label for="w6-accion">Acción concreta</label><textarea id="w6-accion" placeholder="Qué vas a hacer y cuándo."></textarea></div>
+        <div class="field"><label for="w6-metrica">Qué vas a medir</label><textarea id="w6-metrica" placeholder="Una señal observable..."></textarea></div>
+      </section>
+    </div>
+
+    <div class="section">
+      <div class="field-grid">
+        <div class="field">
+          <label for="mantener">Lo que quiero mantener después de los 40 días</label>
+          <textarea id="mantener" placeholder="Un ritual, una conversación, una revisión semanal..."></textarea>
+        </div>
+        <div class="field">
+          <label for="siguiente">Mi próximo expediente</label>
+          <textarea id="siguiente" placeholder="El siguiente foco que voy a construir."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <p class="small-note">El lunes eliges el foco. El viernes revisas lo que pasó. Un solo cambio por semana; si cambias todo, no sabrás qué funcionó.</p>
+    <div class="footer"><span>Expediente 40 · Enfoque semanal</span><span class="saved" id="saved">Se guarda en este dispositivo.</span><span>Leart Group</span></div>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+      const KEY = "expediente40:enfoque:v1";
+      const ids = [];
+      for (let w = 1; w <= 6; w++) ids.push("w" + w + "-foco", "w" + w + "-accion", "w" + w + "-metrica");
+      ids.push("mantener", "siguiente");
+      const $ = (id) => document.getElementById(id);
+      function save() {
+        const data = {};
+        ids.forEach((id) => { if ($(id)) data[id] = $(id).value; });
+        try { localStorage.setItem(KEY, JSON.stringify(data)); $("saved").textContent = "Guardado."; } catch (e) {}
+      }
+      function load() {
+        try {
+          const raw = localStorage.getItem(KEY);
+          if (!raw) return;
+          const data = JSON.parse(raw);
+          ids.forEach((id) => { if (data[id] != null && $(id)) $(id).value = data[id]; });
+        } catch (e) {}
+      }
+      ids.forEach((id) => { if ($(id)) $(id).addEventListener("input", save); });
+      $("limpiar").addEventListener("click", () => {
+        if (!confirm("¿Limpiar todo el planner?")) return;
+        ids.forEach((id) => { if ($(id)) $(id).value = ""; });
+        try { localStorage.removeItem(KEY); } catch (e) {}
+        $("saved").textContent = "Planner limpio.";
+      });
+      $("imprimir").addEventListener("click", save);
+      $("imprimir").addEventListener("click", () => window.print());
+      load();
+    })();
+  </script>
+</body>
+</html>

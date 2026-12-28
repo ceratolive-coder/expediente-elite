@@ -1,0 +1,909 @@
+{
+  "product": "Expediente 40",
+  "version": "0.1-prototipo",
+  "voice": "voz_usuario",
+  "phases": [
+    {
+      "number": 1,
+      "name": "El Diagnóstico",
+      "objective": "Ver con claridad dónde compites por precio y qué señal está enviando tu oferta."
+    },
+    {
+      "number": 2,
+      "name": "El Precio",
+      "objective": "Diseñar y defender un precio que corresponda a la categoría y a la experiencia que prometes."
+    },
+    {
+      "number": 3,
+      "name": "El Acceso",
+      "objective": "Diseñar un acceso que filtre por encaje, con límites reales que puedas explicar."
+    },
+    {
+      "number": 4,
+      "name": "La Pertenencia",
+      "objective": "Construir el código, la comunidad y el plan para que el cliente se reconozca y se quede."
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "phase": 1,
+      "kind": "lesson",
+      "title": "La señal que estás enviando",
+      "principle": "Tu oferta no tiene un problema de precio; tiene un problema de señal.",
+      "case": "A finales del siglo XIX, Thorstein Veblen describió el consumo como una forma de mostrar posición: ciertos bienes se compran, en parte, para que otros vean lo que uno puede permitirse. No es que el objeto sea inútil; es que el objeto también dice algo. Con tu oferta pasa lo mismo. Antes de leer tu propuesta, el cliente ya está leyendo señales: tu precio, tu lenguaje, tu forma de presentarte, a quién atiendes y quién te recomienda.",
+      "why": "Si tu oferta no envía una señal clara de categoría, el cliente no se queda sin información: usa el precio como atajo. Y si el precio es el único dato, casi siempre vas a parecer caro o barato, nunca la opción correcta.",
+      "mission": "Escribe tus 5 últimas ventas o prospectos y, al lado, por qué te eligieron. Si no lo sabes, anota la razón que crees. Marca en cuáles el precio fue el tema principal.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 2",
+        "note": "Diagnóstico: los cuatro síntomas."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-01.mp3",
+      "audioDuration": 40.0
+    },
+    {
+      "day": 2,
+      "phase": 1,
+      "kind": "lesson",
+      "title": "Los cuatro síntomas",
+      "principle": "Precio, valor, acceso y pertenencia: los cuatro síntomas de una señal rota.",
+      "case": "El Códice nombra cuatro síntomas de una oferta que compite por precio: sientes que tu cliente no valora lo que haces, tienes que justificar el precio, el descuento se vuelve tu argumento principal y cada vez más gente te compara con opciones baratas. No son problemas separados. Son señales de que el cliente no puede distinguir en qué categoría estás.",
+      "why": "Nombrar el síntoma evita que trates de arreglar el precio cuando el problema está en la categoría. Un descuento tapa el síntoma; una señal clara cambia la conversación.",
+      "mission": "Marca los síntomas que reconoces y escribe un ejemplo real de cada uno. No busques quedar bien: busca el patrón.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 2",
+        "note": "Señales en la vida real."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-02.mp3",
+      "audioDuration": 36.5
+    },
+    {
+      "day": 3,
+      "phase": 1,
+      "kind": "lesson",
+      "title": "El cliente que no compra",
+      "principle": "La gente no compara lo que no puede ver; compara señales.",
+      "case": "Un cliente no tiene acceso a tu proceso completo, a tus horas de trabajo ni a tu intención. Solo ve una parte: el precio, la promesa, la prueba y el aspecto de tu oferta. Eso no lo hace superficial. Lo hace humano: decidir con información incompleta. Tu trabajo no es mostrar todo lo que haces; es hacer visible la diferencia que importa.",
+      "why": "La conversación de “está caro” suele ser una conversación sobre información. Si el cliente no puede ver el valor, usar el precio es una decisión racional.",
+      "mission": "Elige 3 clientes o prospectos. Escribe tres cosas: qué creían que compraban, qué les preocupaba y qué señal los convenció (o los frenó).",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Diario de archivo",
+        "note": "Tres conversaciones valen más que una encuesta."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-03.mp3",
+      "audioDuration": 41.5
+    },
+    {
+      "day": 4,
+      "phase": 1,
+      "kind": "lesson",
+      "title": "Lo que realmente vendes",
+      "principle": "El cliente no compra tu proceso; compra el cambio de estado.",
+      "case": "Un bolso no es solo un bolso: puede ser la entrada a un código. Un servicio de consultoría no es solo una reunión: puede ser la transición de “no sé cómo cobrar” a “tengo una oferta que puedo defender”. Jean-Noël Kapferer y Vincent Bastien describen el lujo como una forma de gestionar el deseo y la distancia; el objeto es una parte, pero el valor está en lo que el objeto permite ser. Pregúntate qué compra realmente tu cliente cuando te compra a ti.",
+      "why": "Si vendes el proceso, compites con quien hace un proceso parecido. Si vendes el cambio de estado, compites por el resultado y por la confianza de que puedes entregarlo.",
+      "mission": "Escribe dos columnas: “lo que entrego” y “lo que mi cliente puede dejar de ser o llegar a ser”. Traduce tu servicio a una frase de resultado.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Plantilla de promesa",
+        "note": "Entregable / resultado / prueba."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-04.mp3",
+      "audioDuration": 40.9
+    },
+    {
+      "day": 5,
+      "phase": 1,
+      "kind": "lesson",
+      "title": "Tu categoría",
+      "principle": "El costo cubre lo que haces. La categoría dice a quién le hablas.",
+      "case": "Hermès no compite por ser “un bolso más barato”. Su problema no es que la gente no conozca la marca; es que no todos pueden cruzarse con su acceso. La marca gestiona una puerta. Otro tanto hacen Ferrari y las casas de lujo cuando protegen su producción: no venden solo objetos, venden una categoría y las reglas para entrar. Tu oferta también está diciendo, aunque no lo quieras, en qué categoría estás.",
+      "why": "Si no eliges categoría, el cliente elige por ti: la más obvia, la del precio. La categoría define el set de comparación, el lenguaje y el tipo de cliente que se sienta llamado.",
+      "mission": "Completa esta frase: “No compito con ______; compito con ______”. Luego escribe la categoría que quieres ocupar en la mente de tu cliente.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 4",
+        "note": "El precio es una señal; la categoría también."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-05.mp3",
+      "audioDuration": 38.2
+    },
+    {
+      "day": 6,
+      "phase": 1,
+      "kind": "lesson",
+      "title": "La promesa en una frase",
+      "principle": "Una promesa clara vence a diez argumentos.",
+      "case": "Un prospecto no tiene tiempo para descifrar tu oferta. Si tu propuesta necesita tres explicaciones y una llamada para entenderse, el cliente puede usar el precio como única referencia. Una promesa clara no simplifica tu trabajo: simplifica la decisión de comprar. Para quién es, qué cambia y por qué tu forma de hacerlo es distinta.",
+      "why": "Tu promesa es la primera señal de categoría. Si es vaga, el cliente rellena el vacío con sus suposiciones; casi siempre, las más baratas.",
+      "mission": "Reescribe tu promesa en una frase con esta estructura: “Ayudo a ______ a ______, con ______, sin ______”. Cámbiala tres veces y quédate con la más específica.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Plantilla",
+        "note": "Para quién / qué logra / por qué tú."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-06.mp3",
+      "audioDuration": 36.0
+    },
+    {
+      "day": 7,
+      "phase": 1,
+      "kind": "review",
+      "title": "Enfoque semanal 01",
+      "principle": "Sin revisión, una semana se convierte en una colección de urgencias.",
+      "case": "Hoy no toca una idea nueva. Toca leer lo que escribiste y elegir una sola cosa para la próxima semana. El objetivo no es hacer más: es quitar una fricción que te está costando claridad. Revisa tu diagnóstico: síntomas, cliente, resultado, categoría, promesa. ¿Cuál de esos cinco puntos, si lo arreglas, hace que todo lo demás sea más fácil?",
+      "why": "Las ofertas mejoran por iteraciones pequeñas y constantes, no por un cambio total cada lunes. Un foco por semana te da evidencia para la siguiente decisión.",
+      "mission": "Escribe una página: qué viste, qué te incomodó y cuál será tu único foco para la semana 2. Anota una acción concreta para mañana.",
+      "diary": [
+        "Lo que funcionó esta semana…",
+        "Lo que me frenó…",
+        "Mi único foco para la próxima semana…"
+      ],
+      "resource": {
+        "label": "Enfoque semanal",
+        "note": "Una página; un foco; una acción."
+      },
+      "minutes": 20,
+      "audio": "audio/dia-07.mp3",
+      "audioDuration": 39.0
+    },
+    {
+      "day": 8,
+      "phase": 1,
+      "kind": "lesson",
+      "title": "Tu prueba",
+      "principle": "El estatus se muestra con evidencia; la evidencia se construye.",
+      "case": "Jonah Berger y Morgan Ward mostraron que ciertas señales sutiles pueden comunicar estatus a quien sabe leerlas. En tu oferta pasa algo parecido: una prueba puede ser un caso, un número, una demostración, una reseña, un proceso visible o un antes/después. No todas las pruebas son números; pero todas reducen el riesgo de creer.",
+      "why": "Sin prueba, tu promesa es una aspiración. El cliente necesita algo que pueda mostrarle a su propia desconfianza.",
+      "mission": "Haz un inventario de tus pruebas. Luego crea una nueva: un caso breve de un cliente, un resultado medible o una demostración pública de tu proceso.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 9",
+        "note": "Seis piezas, cinco errores, una señal."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-08.mp3",
+      "audioDuration": 40.0
+    },
+    {
+      "day": 9,
+      "phase": 1,
+      "kind": "lesson",
+      "title": "El costo de tu precio actual",
+      "principle": "Un precio no es una cifra: es una posición.",
+      "case": "Si tu precio no cubre tus costos, tu tiempo y tu margen, no estás vendiendo: estás subsidiando la operación con tu vida. Calcula con honestidad. No se trata de subir por vanidad, sino de saber cuánto necesitas para sostener el nivel de servicio que prometes. Un precio que no se sostiene no dura; y un negocio que no dura no puede cuidar al cliente.",
+      "why": "Bajar el precio para cerrar una venta suele trasladar el problema al futuro: más trabajo, menos margen, más prisa. Es mejor descubrirlo ahora que después de tres meses.",
+      "mission": "Calcula: ingresos por proyecto, horas de trabajo, costos directos, margen que necesitas. Escribe tu precio mínimo sostenible y compáralo con el actual.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Calculadora de precio",
+        "note": "Costos, tiempo, margen."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-09.mp3",
+      "audioDuration": 35.5
+    },
+    {
+      "day": 10,
+      "phase": 1,
+      "kind": "review",
+      "title": "Cierre: tu diagnóstico",
+      "principle": "Sin diagnóstico no hay decisión; hay reacción.",
+      "case": "Llegaste al final de la primera fase. Ya no tienes una oferta “en general”: tienes una lectura de tu señal, tu cliente, tu resultado, tu categoría, tu promesa, tu prueba y tu precio mínimo. Ahora hay que convertir esa lectura en una decisión. El día 11 empieza el trabajo de precio; antes, cierra el diagnóstico con una página que puedas releer en dos minutos.",
+      "why": "El archivo no sirve si no se puede consultar. Un diagnóstico claro es la base para discutir precio sin improvisar.",
+      "mission": "Escribe una página de diagnóstico con: cliente, promesa, categoría, síntoma principal, prueba más fuerte y precio mínimo. Añade una frase: “Lo que voy a dejar de hacer es…”.",
+      "diary": [
+        "Mi cliente ideal es…",
+        "La señal que más necesito corregir es…",
+        "Mi decisión para la fase de precio es…"
+      ],
+      "resource": {
+        "label": "Plantilla de diagnóstico",
+        "note": "Una página, seis decisiones."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-10.mp3",
+      "audioDuration": 42.3
+    },
+    {
+      "day": 11,
+      "phase": 2,
+      "kind": "lesson",
+      "title": "El valor no es el precio",
+      "principle": "El precio no solo informa: cambia lo que esperas y lo que experimentas.",
+      "case": "En un experimento de neurociencia, los participantes creyeron probar vinos distintos vendidos a precios distintos; algunos de esos vinos eran el mismo. Un precio más alto aumentó el placer reportado y la actividad en la corteza orbitofrontal medial (Plassmann, O'Doherty, Shiv y Rangel, 2008). El estudio no prueba que el sabor objetivo cambie; muestra que la expectativa modula la experiencia. Tu precio también crea una expectativa antes de que el cliente pruebe lo que haces.",
+      "why": "Si tu precio es coherente con la experiencia, el cliente lo vive como parte de lo que recibe. Si es incoherente, aparece la duda: “si es tan bueno, ¿por qué es tan barato?” o “si es tan caro, ¿por qué no se siente así?”.",
+      "mission": "Escribe qué expectativa crea tu precio hoy y describe una experiencia concreta de tu entrega que la sostenga o la contradiga. Si no tienes evidencia, anota lo que deberías cambiar.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 4",
+        "note": "El precio es una señal."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-11.mp3",
+      "audioDuration": 38.2
+    },
+    {
+      "day": 12,
+      "phase": 2,
+      "kind": "lesson",
+      "title": "El costo de tu trabajo",
+      "principle": "Cubre lo que haces; el precio de categoría paga lo que vales.",
+      "case": "Si tu precio no cubre tus costos, tu tiempo y tu margen, no estás vendiendo: estás subsidiando la operación con tu vida. No se trata de subir por vanidad, sino de saber cuánto necesitas para sostener el nivel de servicio que prometes. Un precio que no se sostiene no dura; y un negocio que no dura no puede cuidar al cliente.",
+      "why": "Bajar el precio para cerrar una venta suele trasladar el problema al futuro: más trabajo, menos margen, más prisa. Es mejor descubrirlo ahora que después de tres meses.",
+      "mission": "Calcula: ingresos por proyecto, horas de trabajo, costos directos y margen que necesitas. Escribe tu precio mínimo sostenible y compáralo con el actual.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Calculadora de Precio",
+        "note": "Costos, tiempo, margen."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-12.mp3",
+      "audioDuration": 37.0
+    },
+    {
+      "day": 13,
+      "phase": 2,
+      "kind": "lesson",
+      "title": "La arquitectura de tres niveles",
+      "principle": "Una escalera ordena la decisión; no la confunde.",
+      "case": "Cuando un cliente solo tiene una opción, la decisión es binaria: sí o no. Cuando tienes tres niveles, puede elegir cómo entrar. El Códice propone una arquitectura: una entrada clara, una opción principal y un nivel alto que orienta la comparación. No es una escalera para confundir; es una forma de que cada cliente encuentre el lugar que corresponde a su necesidad y a su capacidad.",
+      "why": "Tres niveles bien diseñados te permiten atender a clientes distintos sin destruir tu precio. Si todos los niveles ofrecen lo mismo, no hay escalera; hay ruido.",
+      "mission": "Diseña tres niveles: entrada, principal y alto. Para cada uno escribe: para quién es, qué incluye, qué no incluye y una frase que lo distinga.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 4",
+        "note": "Arquitectura de tres niveles."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-13.mp3",
+      "audioDuration": 35.5
+    },
+    {
+      "day": 14,
+      "phase": 2,
+      "kind": "lesson",
+      "title": "El ancla",
+      "principle": "El nivel más alto no es el que más vendes: es el que orienta la decisión.",
+      "case": "La comparación no es absoluta: depende de lo que está al lado. Un nivel alto bien construido le da contexto al nivel principal y puede hacer que la opción del medio se sienta razonable. Pero un ancla no puede ser un adorno: tiene que incluir algo real, con valor demostrable y una razón para existir. Si solo sirve para asustar, el cliente lo detecta.",
+      "why": "El ancla ayuda al cliente a entender qué es “mucho” y qué es “suficiente” en tu categoría. También te obliga a pensar si tu nivel principal está bien posicionado.",
+      "mission": "Crea un nivel ancla con una frase que lo justifique. Escribe qué incluye y para quién es; no lo pongas solo para parecer caro.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Plantilla",
+        "note": "Tres niveles, una escalera coherente."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-14.mp3",
+      "audioDuration": 41.0
+    },
+    {
+      "day": 15,
+      "phase": 2,
+      "kind": "lesson",
+      "title": "El descuento comunica",
+      "principle": "Descontar sin razón transmite que tu precio estaba inflado.",
+      "case": "El descuento no es solo un número: es un mensaje. Si tu precio siempre está “en oferta”, el cliente aprende a esperar la siguiente rebaja. Si das una condición especial, debe tener una razón y un límite: una cohorte de lanzamiento, un cupo real, una forma de pago, un intercambio claro. La diferencia entre una condición y una concesión es la razón.",
+      "why": "Un descuento mal usado entrena a tu cliente a no pagar tu precio. La escasez y el acceso pierden valor cuando se convierten en un gesto de desesperación.",
+      "mission": "Decide cuándo y cómo darás una condición especial. Escribe la razón, el límite y qué recibes a cambio (si aplica). Si no puedes explicarlo en una frase, no lo hagas.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Guion",
+        "note": "Cuándo sí y cuándo no descontar."
+      },
+      "minutes": 20,
+      "audio": "audio/dia-15.mp3",
+      "audioDuration": 36.2
+    },
+    {
+      "day": 16,
+      "phase": 2,
+      "kind": "lesson",
+      "title": "La conversación de precio",
+      "principle": "El precio se defiende en la conversación, no en la etiqueta.",
+      "case": "Muchas ventas se pierden en el momento en que se dice el precio: el vendedor se disculpa, lo baja antes de que se lo pidan o llena el silencio con argumentos. La conversación es parte de la oferta. Decir el precio con calma, sin pedir perdón y sin justificar de más, es una señal de que sabes lo que vale lo que haces. Después, callar tres segundos y dejar que el cliente piense.",
+      "why": "Tu tono también es una señal. Si tú mismo tratas el precio como una molestia, el cliente lo tratará igual.",
+      "mission": "Escribe y ensaya tu frase para decir el precio. Grábate una vez. Observa si te disculpas, si lo bajas antes de tiempo o si llenas el silencio.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Guion de Oferta",
+        "note": "Tu frase de precio."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-16.mp3",
+      "audioDuration": 37.0
+    },
+    {
+      "day": 17,
+      "phase": 2,
+      "kind": "lesson",
+      "title": "Las tres objeciones",
+      "principle": "Una objeción no siempre es un no; a veces es una petición de claridad.",
+      "case": "“Está caro” puede significar que no entiende el valor. “Lo tengo que pensar” puede significar que no tiene urgencia o que no confía. “Lo vi más barato” puede significar que está comparando categorías distintas. Ninguna de esas frases es una acusación; son puntos de información. Tu trabajo no es ganar el debate: es responder con una pregunta y verificar si el encaje existe.",
+      "why": "Discutir con una objeción la convierte en una pelea; explorarla la convierte en una conversación. La objeción no es el enemigo: la confusión sí.",
+      "mission": "Escribe una respuesta honesta para cada una de las tres objeciones. Por cada una, anota una pregunta que te ayude a entender qué hay detrás.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Guion de Oferta",
+        "note": "Preguntas y respuestas."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-17.mp3",
+      "audioDuration": 37.1
+    },
+    {
+      "day": 18,
+      "phase": 2,
+      "kind": "lesson",
+      "title": "La prueba de precio",
+      "principle": "Un precio se prueba con conversaciones, no con temor.",
+      "case": "Un precio no se valida en tu cabeza; se valida en conversaciones reales. Habla con tres prospectos, presenta tu precio y observa su primera reacción. No tienes que cerrar todavía. Lo que buscas es evidencia: ¿entienden la comparación? ¿Preguntan por el valor o solo por el descuento? ¿La objeción es de precio o de confianza? Prueba una variable a la vez.",
+      "why": "Si no preguntas, nunca sabrás si el problema es el precio o la historia que lo acompaña. Las tres conversaciones te dan una hipótesis que puedes probar.",
+      "mission": "Habla con 3 prospectos. Presenta tu precio y registra su primera reacción, la objeción principal y qué pregunta te hicieron. No cierres todavía.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Registro de prueba",
+        "note": "Tres conversaciones, una decisión."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-18.mp3",
+      "audioDuration": 37.0
+    },
+    {
+      "day": 19,
+      "phase": 2,
+      "kind": "review",
+      "title": "Enfoque semanal 02",
+      "principle": "Los números no son un veredicto: son una brújula.",
+      "case": "Hoy no toca una idea nueva. Toca revisar la semana de precio: el margen, las conversaciones, los tiempos, las objeciones. ¿Qué cambió cuando dijiste el número en voz alta? ¿Qué cliente se sintió más cerca y cuál se alejó? Ajusta una sola variable para la semana 3; si cambias el precio, el mensaje y la oferta al mismo tiempo, no sabrás qué funcionó.",
+      "why": "Las ofertas mejoran por iteraciones pequeñas y constantes. Un foco por semana te da evidencia para la siguiente decisión.",
+      "mission": "Revisa tus números y conversaciones. Escribe una página: qué funcionó, qué se trabó y cuál será tu único foco para la semana 3. Anota una acción concreta para mañana.",
+      "diary": [
+        "Lo que funcionó esta semana…",
+        "Lo que me frenó…",
+        "Mi único foco para la próxima semana…"
+      ],
+      "resource": {
+        "label": "Enfoque semanal",
+        "note": "Una página; un foco; una acción."
+      },
+      "minutes": 20,
+      "audio": "audio/dia-19.mp3",
+      "audioDuration": 37.0
+    },
+    {
+      "day": 20,
+      "phase": 2,
+      "kind": "review",
+      "title": "Cierre: tu precio",
+      "principle": "Un precio defendible es parte de la promesa.",
+      "case": "Llegaste al final de la fase de precio. Ya tienes costos, tres niveles, un ancla, un guion de conversación y tres conversaciones reales. Ahora hay que cerrar: un precio final, unas condiciones y un argumento que puedas decir en una frase. No busques el precio perfecto; busca uno que puedas defender con evidencia y que estés dispuesto a sostener.",
+      "why": "Un precio que no puedes defender en voz alta es un precio que vas a bajar en la primera objeción. La decisión de hoy es el cimiento de la fase de acceso.",
+      "mission": "Escribe tu precio final, tus condiciones y tu argumento en una frase. Añade: “Lo que no voy a hacer para cerrar una venta es…”. Prepárate para la fase de acceso.",
+      "diary": [
+        "Mi precio final es…",
+        "La condición que lo sostiene es…",
+        "Lo que no voy a hacer para cerrar es…"
+      ],
+      "resource": {
+        "label": "Plantilla",
+        "note": "Precio, condiciones y argumento."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-20.mp3",
+      "audioDuration": 37.8
+    },
+    {
+      "day": 21,
+      "phase": 3,
+      "kind": "lesson",
+      "title": "La escasez con integridad",
+      "principle": "La escasez no es un contador: es un límite que puedes explicar.",
+      "case": "El Códice lo dice con claridad: un límite se administra con integridad. No es un número que se reinicia solo cada semana para parecer urgente; es una condición real de tu negocio. Puede ser tu tiempo, tu capacidad, el número de proyectos que puedes atender bien o un requisito de entrada. Si no puedes explicar por qué existe, no es escasez: es una táctica. Y las tácticas se descubren.",
+      "why": "La escasez funciona cuando el cliente entiende que hay una razón. Si el límite es falso, la venta se sostiene en una mentira que tarde o temprano se cobra en confianza.",
+      "mission": "Escribe un límite real de tu negocio (tiempo, cupos, capacidad o requisito) y explica en una frase por qué existe. Si no encuentras ninguno, anota cuál deberías diseñar.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 5",
+        "note": "La escasez se administra con integridad."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-21.mp3",
+      "audioDuration": 34.5
+    },
+    {
+      "day": 22,
+      "phase": 3,
+      "kind": "lesson",
+      "title": "Los cuatro límites reales",
+      "principle": "Capacidad, tiempo, acceso y requisitos: los límites que se sostienen.",
+      "case": "No todos los límites son iguales. Algunos nacen de la capacidad real (cuántos proyectos puedes atender sin bajar la calidad), del tiempo (una agenda que no se puede estirar), del acceso (un proceso de entrada que protege el resultado) o de los requisitos (lo que un cliente debe tener para que el trabajo funcione). Elegir dos es más honesto y más sostenible que inventar cinco.",
+      "why": "Cuando tu límite es real, no tienes que defenderlo con teatro: lo explicas. El cliente no compra “porque queda poco”; compra porque entiende que hay una razón.",
+      "mission": "Define tus cuatro límites posibles. Elige los dos que sí puedes cumplir y escribe por qué existen. Descarta los que no puedas sostener.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 5",
+        "note": "Cuatro límites reales."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-22.mp3",
+      "audioDuration": 32.9
+    },
+    {
+      "day": 23,
+      "phase": 3,
+      "kind": "lesson",
+      "title": "La escasez de utilería",
+      "principle": "Si el límite no es real, el cliente lo descubre.",
+      "case": "En los experimentos clásicos sobre escasez, las personas valoraron más las galletas cuando creían que quedaban pocas (Worchel, Lee y Adewole, 1975). Eso explica por qué la táctica funciona en el corto plazo; no lo convierte en una buena estrategia. Cuando el cliente descubre que el contador se reinicia, que “quedan 3” siguen ahí la semana siguiente o que el cupo era una decisión comercial disfrazada de límite, la confianza se rompe. La escasez es duradera cuando es verdadera.",
+      "why": "Un límite falso te da una venta y te quita una reputación. Un límite real te obliga a diseñar mejor tu negocio, pero también te da clientes que respetan tu proceso.",
+      "mission": "Detecta una táctica de escasez que usas o has usado y que no puedes sostener. Escríbela y decide cómo reemplazarla por un límite real o eliminarla.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Diario de archivo",
+        "note": "Caso Worchel, Lee y Adewole (1975)."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-23.mp3",
+      "audioDuration": 35.2
+    },
+    {
+      "day": 24,
+      "phase": 3,
+      "kind": "lesson",
+      "title": "El acceso como filtro",
+      "principle": "No es quién puede pagar; es quién encaja.",
+      "case": "El acceso no está para humillar al cliente ni para hacerlo esperar. Está para proteger el resultado: no todos los problemas se resuelven con tu oferta y no todos los clientes están listos para hacer el trabajo. Un proceso de acceso claro le dice al cliente que esto no es una transacción de supermercado; que hay un lugar, una expectativa y una forma de trabajar. También te protege a ti de aceptar clientes que después te van a costar más de lo que pagan.",
+      "why": "El acceso es parte del producto. Si cualquiera entra sin condiciones, el cliente recibe menos de lo que prometiste; si el filtro es caprichoso, se siente una arrogancia innecesaria.",
+      "mission": "Escribe 3 criterios de admisión y 3 de exclusión. Para cada uno, anota una señal observable (no una intuición).",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 6",
+        "note": "El acceso es un filtro."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-24.mp3",
+      "audioDuration": 41.0
+    },
+    {
+      "day": 25,
+      "phase": 3,
+      "kind": "lesson",
+      "title": "La aplicación",
+      "principle": "Filtrar también cuida al cliente.",
+      "case": "Un formulario de aplicación no es una barrera; es una conversación ordenada. Bien diseñado, hace tres cosas: verifica que el cliente tenga el problema que resuelves, le pide que piense qué quiere lograr y reduce el riesgo de que compre por impulso y abandone. Las preguntas correctas no son las que suenan a interrogatorio; son las que te permiten saber si hay encaje antes de que haya dinero de por medio.",
+      "why": "La aplicación te ahorra tiempo, pero sobre todo protege al cliente de comprar algo que no era para él. Un buen filtro también es una buena venta.",
+      "mission": "Diseña 5 preguntas de aplicación: problema, objetivo, contexto, compromiso y presupuesto o capacidad. Escríbelas y pide a alguien que las responda como si fuera un cliente.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Plantilla",
+        "note": "Cinco preguntas de encaje."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-25.mp3",
+      "audioDuration": 39.0
+    },
+    {
+      "day": 26,
+      "phase": 3,
+      "kind": "lesson",
+      "title": "El ritual de admisión",
+      "principle": "El acceso se construye en los primeros quince minutos.",
+      "case": "El cliente ya compró. Ahora empieza la experiencia. Un ritual de admisión bien diseñado —un mensaje de bienvenida, los siguientes pasos, lo que se espera de él, cuándo recibirá el resultado y cómo pedir ayuda— reduce la ansiedad y te posiciona como alguien que dirige el proceso. La primera impresión no se juega en la página de venta; se juega en lo que pasa después del “pagado”.",
+      "why": "El entusiasmo de la compra dura poco. Lo que sostiene la relación es la claridad del siguiente paso. Un cliente que no sabe qué hacer después de pagar se arrepiente o se pierde.",
+      "mission": "Diseña tu bienvenida: un mensaje, los siguientes pasos, las expectativas y una fecha. Envíatelo a ti mismo y cronometra cuánto tarda en entenderse.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Checklist",
+        "note": "Primeros 15 minutos."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-26.mp3",
+      "audioDuration": 40.1
+    },
+    {
+      "day": 27,
+      "phase": 3,
+      "kind": "review",
+      "title": "Enfoque semanal 03",
+      "principle": "El acceso se mide por la calidad de la gente que entra, no por la cantidad de gente que pregunta.",
+      "case": "Hoy toca revisar la semana de acceso: cuántos entraron, cuántos se fueron, qué preguntaron, quién era el más indicado y quién no. No todas las personas que preguntan son clientes; no todos los que se van son una pérdida. Tu tarea es ajustar una sola vara de admisión para la siguiente semana, con evidencia.",
+      "why": "Si cambias el filtro cada vez que alguien se molesta, terminas sin criterio. Si no lo cambias nunca, terminas con clientes que no encajan. Una variable por semana es suficiente.",
+      "mission": "Revisa tus decisiones de acceso: qué funcionó, qué se trabó, qué señal deberías escuchar mejor. Escribe un foco para la semana 4 y una acción concreta.",
+      "diary": [
+        "Lo que funcionó esta semana…",
+        "Lo que me frenó…",
+        "Mi único foco para la próxima semana…"
+      ],
+      "resource": {
+        "label": "Enfoque semanal",
+        "note": "Una página; un foco; una acción."
+      },
+      "minutes": 20,
+      "audio": "audio/dia-27.mp3",
+      "audioDuration": 33.0
+    },
+    {
+      "day": 28,
+      "phase": 3,
+      "kind": "lesson",
+      "title": "El “no” que cuida la oferta",
+      "principle": "Decir no es parte del producto.",
+      "case": "Aceptar a todo el mundo parece una buena estrategia comercial hasta que el cliente equivocado te cuesta el triple: más tiempo, más ansiedad, más revisiones y una reseña que no habla de tu trabajo sino de una expectativa que nunca ibas a cumplir. Rechazar a alguien con respeto y una razón clara no es perder una venta: es proteger la promesa que le hiciste a los clientes que sí encajan.",
+      "why": "Un “no” claro deja la puerta abierta para el momento correcto. Un “sí” irresponsable la cierra para todos.",
+      "mission": "Escribe una respuesta para rechazar a alguien que no encaja: agradece, explica el criterio en una frase y sugiere un siguiente paso útil. Evita justificar de más.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Guion",
+        "note": "Rechazar sin quemar puentes."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-28.mp3",
+      "audioDuration": 37.6
+    },
+    {
+      "day": 29,
+      "phase": 3,
+      "kind": "lesson",
+      "title": "La lista de espera",
+      "principle": "La demanda real se puede medir; la inventada, no.",
+      "case": "Una lista de espera no es un adorno de la página. Es una forma de saber si el mercado quiere lo que ofreces y de ordenar la entrada cuando tu capacidad es limitada. Para que sea honesta, necesita condiciones claras: quién entra, cuándo se abre, qué se pide para reservar y qué ocurre si no se abre. Si la gente se anota y no pasa nada, la lista se convierte en una promesa incumplida.",
+      "why": "La lista de espera te da información antes de abrir la puerta. También te ayuda a no vender cuando todavía no puedes entregar bien.",
+      "mission": "Diseña una lista de espera: qué prometes, qué pides y cuándo avisas. Escribe el mensaje con el que invitarías a alguien a entrar.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Plantilla",
+        "note": "Reglas claras para una lista real."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-29.mp3",
+      "audioDuration": 34.5
+    },
+    {
+      "day": 30,
+      "phase": 3,
+      "kind": "review",
+      "title": "Cierre: tu acceso",
+      "principle": "El filtro es una promesa de calidad.",
+      "case": "Llegaste al final de la fase de acceso. Ya tienes límites reales, criterios de entrada, un formulario, un ritual de bienvenida y una forma de decir no. Ahora hay que cerrar el sistema: en una página, el límite, el proceso y la bienvenida. No se trata de ser inaccesible: se trata de ser claro sobre cómo se entra y qué se puede esperar.",
+      "why": "El acceso es lo que separa una oferta premium de una oferta que intenta vender a todo el mundo. Un sistema claro también te da tranquilidad para decir no.",
+      "mission": "Resume en una página: límite real, criterios, proceso, bienvenida y respuesta al “no”. Prepárate para la fase de pertenencia.",
+      "diary": [
+        "Mi límite real es…",
+        "La señal de encaje más importante es…",
+        "La bienvenida que voy a dar es…"
+      ],
+      "resource": {
+        "label": "Plantilla",
+        "note": "Sistema de acceso en una página."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-30.mp3",
+      "audioDuration": 38.0
+    },
+    {
+      "day": 31,
+      "phase": 4,
+      "kind": "lesson",
+      "title": "Tu código",
+      "principle": "La marca no se compra: se reconoce.",
+      "case": "Una tribu no se forma por tener el mismo logo; se forma por compartir un código. Un código es el conjunto de señales que te dicen “este es de los nuestros”: cómo habla, qué celebra, qué rechaza, qué rituales repite. El Códice propone cinco componentes para construirlo. No se trata de inventar una personalidad; se trata de hacer explícito lo que ya haces cuando estás en tu mejor versión.",
+      "why": "El código reduce la comparación. Cuando alguien se reconoce en tu forma de trabajar, deja de mirar solo el precio; empieza a mirar si pertenece.",
+      "mission": "Escribe tres rituales y tres formas de hablar de tu marca. Luego anota una cosa que tu marca no hace nunca, aunque el mercado la celebre.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 8",
+        "note": "Tu código; cinco componentes."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-31.mp3",
+      "audioDuration": 35.8
+    },
+    {
+      "day": 32,
+      "phase": 4,
+      "kind": "lesson",
+      "title": "Tu manifiesto",
+      "principle": "Un código claro también repele a quien no es.",
+      "case": "Un manifiesto no es un eslogan. Es la declaración de lo que crees y de la forma en que vas a trabajar. También es un filtro: hay clientes que se van a sentir llamados y otros que van a descubrir que no es para ellos. Esa es una buena señal. Si tu manifiesto le habla a todo el mundo, no está diciendo nada.",
+      "why": "Un manifiesto te da un lugar desde el cual decidir. Cuando llega una oportunidad que no encaja, puedes identificar si estás traicionando tu código o si simplemente no es el momento.",
+      "mission": "Escribe tu manifiesto en cinco líneas: qué crees, qué rechazas, cómo trabajas, a quién sirves y qué prometes. Luego léelo en voz alta y elimina lo que suene a folleto.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Plantilla",
+        "note": "Manifiesto en cinco líneas."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-32.mp3",
+      "audioDuration": 35.2
+    },
+    {
+      "day": 33,
+      "phase": 4,
+      "kind": "lesson",
+      "title": "La señal visible",
+      "principle": "El estatus se comunica con pruebas, no con adjetivos.",
+      "case": "Tu código solo existe si se ve. Eso no significa publicar cada día ni mostrar un logo; significa que tus señales visibles sean coherentes: la forma en que presentas una propuesta, el lenguaje de tu web, las pruebas que muestras, la calidad de tus entregables. Berger y Ward (2010) mostraron que las señales sutiles pueden comunicar estatus a quienes saben leerlas. Tu trabajo es que la señal correcta esté donde tu cliente la necesita.",
+      "why": "El cliente no puede leer tu intención; lee lo que ve. Una señal visible y coherente reduce el esfuerzo de creer en ti.",
+      "mission": "Elige una señal para tu web, una para tus redes y una para tus ventas. Revisa cada una: ¿comunica la misma categoría y el mismo código?",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Checklist",
+        "note": "Tres señales, una misma promesa."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-33.mp3",
+      "audioDuration": 41.0
+    },
+    {
+      "day": 34,
+      "phase": 4,
+      "kind": "lesson",
+      "title": "La comunidad",
+      "principle": "Pertenecer es participar; no solo tener acceso.",
+      "case": "Una comunidad no se crea con un grupo lleno de mensajes; se crea con un ritmo y reglas claras. En Expediente 40 la comunidad es un grupo de WhatsApp: tips semanales, un enfoque y una pregunta abierta. No es un espacio para vender ni para quejarse; es una sala de archivo. Lo que sostiene la pertenencia es la consistencia, no el volumen.",
+      "why": "La comunidad convierte el programa en una práctica compartida. También te da información valiosa para mejorar el producto y para conocerte con tus clientes.",
+      "mission": "Diseña tu comunidad: reglas, día de tu tip semanal, una pregunta abierta y un primer tema. Escribe el mensaje de bienvenida que publicarías hoy.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Comunidad de WhatsApp",
+        "note": "Ritmo, reglas y bienvenida."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-34.mp3",
+      "audioDuration": 38.5
+    },
+    {
+      "day": 35,
+      "phase": 4,
+      "kind": "review",
+      "title": "Enfoque semanal 04",
+      "principle": "Una comunidad se cuida con presencia, no con obligación.",
+      "case": "Hoy toca revisar la semana de pertenencia: qué compartió la gente, qué preguntó, qué se repitió y qué te sorprendió. No todas las semanas tendrás la misma energía; no pasa nada. Lo importante es sostener el ritual y ajustar el ritmo para que sea posible cumplirlo. Una comunidad que promete mucho y desaparece genera más distancia que una comunidad pequeña y constante.",
+      "why": "La confianza se construye en la repetición. Un ritual pequeño pero sostenible vale más que una explosión de actividad que no puedes mantener.",
+      "mission": "Revisa la comunidad: qué funcionó, qué se atascó y qué puedes hacer el próximo lunes. Define el día y la hora de tu ritual semanal y anótalos en tu calendario.",
+      "diary": [
+        "Lo que funcionó esta semana…",
+        "Lo que me frenó…",
+        "Mi único foco para la próxima semana…"
+      ],
+      "resource": {
+        "label": "Enfoque semanal",
+        "note": "Una página; un foco; una acción."
+      },
+      "minutes": 20,
+      "audio": "audio/dia-35.mp3",
+      "audioDuration": 37.0
+    },
+    {
+      "day": 36,
+      "phase": 4,
+      "kind": "lesson",
+      "title": "La siguiente oferta",
+      "principle": "La confianza se construye; la siguiente decisión también.",
+      "case": "Un cliente satisfecho no debería tener que volver a empezar de cero contigo. Después de una primera oferta, hay un siguiente paso natural: un nivel superior, una herramienta complementaria, un acompañamiento. La escalera del Códice va de objeto a método, de método a acceso y de acceso a pertenencia. Tu trabajo es diseñar el siguiente paso para que el cliente pueda crecer contigo sin saltar a ciegas.",
+      "why": "La siguiente oferta bien diseñada es una forma de cuidar al cliente y de construir un negocio más estable. No se trata de vender por vender; se trata de tener un lugar al que ir cuando el cliente quiere más.",
+      "mission": "Diseña tu escalera: Códice → oferta de entrada → oferta principal → oferta alta. Escribe para cada paso: para quién es, qué logra y cuál es el precio. Luego decide a quién le ofrecerás el siguiente paso esta semana.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Códice · página 7",
+        "note": "La escalera del estatus."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-36.mp3",
+      "audioDuration": 38.0
+    },
+    {
+      "day": 37,
+      "phase": 4,
+      "kind": "lesson",
+      "title": "El lanzamiento",
+      "principle": "Un lanzamiento es una serie de decisiones, no un grito.",
+      "case": "Un lanzamiento no empieza el día que publicas la oferta. Empieza cuando preparas la conversación: a quién le sirve, qué objeción va a tener, qué prueba necesita y cómo vas a abrir la puerta. Lanzar no es inundar las redes; es hacer visible una oferta para las personas correctas y recordarles que existe hasta que decidan. Sin urgencia falsa y sin promesas que no puedas sostener.",
+      "why": "Un lanzamiento ordenado reduce la improvisación y te da datos. Si sabes qué contaste, a quién y cuándo, puedes aprender de la respuesta.",
+      "mission": "Planifica 7 días de lanzamiento: tres piezas de contenido, dos conversaciones directas, un mensaje a tu comunidad y un día de cierre. Escribe el calendario y la acción principal de cada día.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Calendario",
+        "note": "Siete días, una oferta."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-37.mp3",
+      "audioDuration": 37.8
+    },
+    {
+      "day": 38,
+      "phase": 4,
+      "kind": "lesson",
+      "title": "Los números",
+      "principle": "Lo que no se mide no se corrige.",
+      "case": "El negocio no se mueve por sensaciones. Se mueve por conversaciones, decisiones y números. No necesitas un tablero con veinte métricas; necesitas cinco que te digan si tu oferta, tu precio, tu acceso y tu pertenencia están funcionando. Mide lo que depende de ti y lo que te ayuda a decidir el siguiente paso: conversaciones, propuestas, ventas, margen, satisfacción.",
+      "why": "Medir sin obsesionarte te da libertad. Si un número no está bien, cambias una variable; no te sientes mal contigo ni con tu proyecto.",
+      "mission": "Define cinco métricas: una de oferta, una de precio, una de acceso, una de pertenencia y una de conversión. Para cada una, anota cómo la vas a medir y cuándo la vas a revisar.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Tablero",
+        "note": "Cinco métricas; una revisión semanal."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-38.mp3",
+      "audioDuration": 39.8
+    },
+    {
+      "day": 39,
+      "phase": 4,
+      "kind": "lesson",
+      "title": "El mantenimiento",
+      "principle": "Lo que se sostiene no se reinventa cada lunes.",
+      "case": "Terminar los 40 días no significa que ahora tengas que crear un negocio nuevo. Significa que tienes un sistema: una oferta más clara, un precio defendible, un acceso definido y un código. El mantenimiento es lo que haces cada semana para que ese sistema siga vivo: revisar números, conversar con clientes, cuidar la comunidad, ajustar una variable. No es una revolución; es una rutina.",
+      "why": "Un sistema sin mantenimiento se convierte en un recuerdo. La rutina semanal es lo que convierte una decisión en una práctica.",
+      "mission": "Escribe tu rutina semanal de revisión: cuándo revisas números, cuándo hablas con clientes, cuándo publicas, cuándo cuidas la comunidad. Bloquea esos espacios en tu calendario para las próximas cuatro semanas.",
+      "diary": [
+        "Hoy ejecuté…",
+        "Lo que puede sabotearme…",
+        "Cómo voy a responder…"
+      ],
+      "resource": {
+        "label": "Planner",
+        "note": "Cuatro semanas de mantenimiento."
+      },
+      "minutes": 25,
+      "audio": "audio/dia-39.mp3",
+      "audioDuration": 40.0
+    },
+    {
+      "day": 40,
+      "phase": 4,
+      "kind": "review",
+      "title": "Cierre: tu próximo expediente",
+      "principle": "Terminar no es cerrar; es dejar un sistema.",
+      "case": "Llegaste al día 40. No terminas con una fórmula perfecta; terminas con un diagnóstico, un precio, un acceso, un código y una comunidad. Eso es más de lo que tenía la mayoría cuando empezó. Tu próximo expediente puede ser una oferta nueva, una versión más alta, un cliente que no te atrevías a buscar o una conversación que estabas evitando. El archivo no se cierra: se actualiza.",
+      "why": "El valor de un método se mide en lo que te permite hacer después. Este es el momento de elegir el siguiente foco, no de esperar a sentirte listo.",
+      "mission": "Escribe tu plan de 7 días: una decisión, una conversación, una pieza de contenido y una revisión. Luego escribe tu próximo foco: ¿qué vas a construir en los siguientes 40 días?",
+      "diary": [
+        "Lo que más cambió en mí…",
+        "Lo que quiero sostener…",
+        "Mi próximo expediente es…"
+      ],
+      "resource": {
+        "label": "Plantilla",
+        "note": "Plan de 7 días y próximo foco."
+      },
+      "minutes": 30,
+      "audio": "audio/dia-40.mp3",
+      "audioDuration": 42.8
+    }
+  ]
+}

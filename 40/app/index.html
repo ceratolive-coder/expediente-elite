@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1118">
+  <meta name="description" content="Expediente 40: 40 días para reconstruir tu oferta, tu precio y tu acceso.">
+  <title>Expediente 40 · Archivo de posicionamiento</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app-main">Saltar al contenido</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div id="access-gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate__panel">
+      <div class="gate__brand">
+        <span class="brand__mark" aria-hidden="true">E<span>40</span></span>
+        <span class="brand__copy"><strong>EXPEDIENTE 40</strong><small>Archivo de posicionamiento</small></span>
+      </div>
+      <p class="kicker">ACCESO · ARCHIVO 40</p>
+      <h1 id="gate-title">Tu <em>expediente</em><br>empieza aquí.</h1>
+      <p class="lead">Ingresa el código que recibiste después de tu compra. Es personal y te da acceso a la app, los bonos y la comunidad.</p>
+      <form id="gate-form" class="gate__form" novalidate>
+        <label for="gate-code">Código de acceso</label>
+        <input id="gate-code" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="E40-..." aria-describedby="gate-error">
+        <button class="btn btn--gold btn--full" type="submit">Abrir mi archivo <span class="btn__arrow">↗</span></button>
+        <p id="gate-error" class="gate__error" role="alert"></p>
+      </form>
+      <p class="gate__help">¿Aún no tienes acceso? <a href="../venta/">Conoce Expediente 40</a>.</p>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Expediente 40, inicio">
+      <span class="brand__mark" aria-hidden="true">E<span>40</span></span>
+      <span class="brand__copy">
+        <strong>EXPEDIENTE 40</strong>
+        <small>Archivo de posicionamiento</small>
+      </span>
+    </a>
+    <div class="topbar__status">
+      <div class="progress" aria-label="Progreso del programa">
+        <div class="progress__bar"><span id="topbar-progress"></span></div>
+        <span id="topbar-progress-label">0 / 40</span>
+      </div>
+      <button id="install-btn" class="btn btn--ghost btn--small" hidden>Instalar</button>
+    </div>
+  </header>
+
+  <main id="app-main" class="app">
+    <!-- SENDA -->
+    <section id="view-home" class="view" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero__copy">
+          <p class="kicker">ARCHIVO EN CURSO · <span id="hero-phase-label">FASE 01 · EL DIAGNÓSTICO</span></p>
+          <h1 id="home-title">Tu oferta no necesita más contenido.<br><em>Necesita una señal.</em></h1>
+          <p class="lead">40 días. Una misión diaria. Un caso, una acción y una decisión. Sin motivación vacía.</p>
+          <div class="hero__actions">
+            <button id="continue-btn" class="btn btn--gold" type="button">Abrir día <span id="continue-day">01</span></button>
+            <span id="continue-note" class="hero__note"></span>
+          </div>
+        </div>
+        <aside class="hero__card" aria-label="Resumen del avance">
+          <span class="stamp">ARCHIVO 40</span>
+          <p class="hero__card-kicker">TU AVANCE</p>
+          <p class="hero__card-number"><span id="completed-count">00</span><small>/ 40</small></p>
+          <p class="hero__card-label">días cumplidos</p>
+          <div class="phase-pips" id="hero-pips" aria-hidden="true"></div>
+          <p id="hero-next-label" class="hero__card-note">Empieza por el día 01.</p>
+        </aside>
+      </div>
+
+      <section class="section" aria-labelledby="senda-title">
+        <div class="section-head">
+          <div>
+            <p class="kicker">LA SENDA</p>
+            <h2 id="senda-title">Cuatro fases. <em>Cuarenta decisiones.</em></h2>
+          </div>
+          <p class="section-head__note">Cada día se desbloquea cuando cumples el anterior. Vuelve cuando quieras: tu progreso queda guardado en este dispositivo.</p>
+        </div>
+        <div id="phase-list" class="phases"></div>
+      </section>
+    </section>
+
+    <!-- ARCHIVO -->
+    <section id="view-archive" class="view" aria-labelledby="archive-title" hidden>
+      <div class="page-head">
+        <p class="kicker">EL ARCHIVO</p>
+        <h1 id="archive-title">Tus herramientas.<br><em>No son para acumular.</em></h1>
+        <p class="lead">Cada recurso está pensado para usarse en uno de los 40 días. Los bonos y add-ons se activan con tu acceso.</p>
+      </div>
+      <section class="section" aria-labelledby="included-title">
+        <div class="section-head">
+          <div><p class="kicker">INCLUIDO</p><h2 id="included-title">Lo que ya trae <em>tu expediente.</em></h2></div>
+        </div>
+        <div id="included-grid" class="resource-grid"></div>
+      </section>
+      <section class="section" aria-labelledby="addons-title">
+        <div class="section-head">
+          <div><p class="kicker">ADD-ONS</p><h2 id="addons-title">Para cuando quieras <em>más estructura.</em></h2></div>
+        </div>
+        <div id="addons-grid" class="resource-grid"></div>
+      </section>
+    </section>
+
+    <!-- COMUNIDAD -->
+    <section id="view-community" class="view" aria-labelledby="community-title" hidden>
+      <div class="page-head">
+        <p class="kicker">LA SALA DE ARCHIVO</p>
+        <h1 id="community-title">No estás aplicando esto<br><em>en solitario.</em></h1>
+        <p class="lead">Un grupo privado de WhatsApp para compartir avances, dudas y decisiones. Tips semanales, un foco y una pregunta abierta. Sin promesas y sin ventas.</p>
+      </div>
+      <div class="community-grid">
+        <article class="panel">
+          <p class="kicker">EL RITMO</p>
+          <h2>Una semana, <em>tres citas.</em></h2>
+          <ul class="rhythm">
+            <li><span>Lun</span><div><strong>Enfoque semanal</strong><p>Un foco y una acción para la semana.</p></div></li>
+            <li><span>Mié</span><div><strong>Tip de archivo</strong><p>Una idea de precio, acceso o pertenencia.</p></div></li>
+            <li><span>Vie</span><div><strong>Pregunta abierta</strong><p>Comparte un avance o una duda concreta.</p></div></li>
+          </ul>
+          <a id="whatsapp-link" class="btn btn--gold" href="#" target="_blank" rel="noopener">Entrar a la comunidad <span class="btn__arrow">↗</span></a>
+          <p id="whatsapp-note" class="fineprint">El enlace de la comunidad se activa con tu acceso.</p>
+        </article>
+        <article class="panel panel--paper">
+          <p class="kicker">REGLAS DE LA SALA</p>
+          <h2>Lo que cuidamos <em>aquí.</em></h2>
+          <ol class="rules">
+            <li><strong>Respeto y discreción.</strong> Lo que se comparte en la sala no sale de la sala.</li>
+            <li><strong>Avances, no ventas.</strong> Sin promociones, afiliados ni spam.</li>
+            <li><strong>Preguntas concretas.</strong> Una pregunta, contexto y qué has intentado.</li>
+            <li><strong>Sin promesas.</strong> Nada de garantías de ingresos, salud o asesoría legal.</li>
+            <li><strong>Materiales privados.</strong> No se comparten ni se revenden.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" aria-label="Navegación principal">
+    <button class="tab is-active" data-view="home" type="button" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h10"/></svg>
+      <span>Senda</span>
+    </button>
+    <button class="tab" data-view="archive" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h16v12H4zM4 7.5V5h16v2.5M9 12h6"/></svg>
+      <span>Archivo</span>
+    </button>
+    <button class="tab" data-view="community" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h14v9H9.5L6 18.5v-3H5z"/></svg>
+      <span>Comunidad</span>
+    </button>
+  </nav>
+
+  <div id="day-sheet" class="sheet" hidden>
+    <div class="sheet__backdrop" data-close-sheet></div>
+    <article class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1">
+      <button class="sheet__close" type="button" data-close-sheet aria-label="Cerrar día">×</button>
+      <div id="sheet-content"></div>
+    </article>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

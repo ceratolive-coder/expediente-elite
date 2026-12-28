@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guion de Oferta · Expediente 40</title>
+  <link rel="stylesheet" href="bonos.css">
+</head>
+<body>
+  <header class="screen-bar">
+    <a class="screen-brand" href="../">
+      <img src="../icons/icon-192.png" alt="">
+      EXPEDIENTE 40
+    </a>
+    <div class="screen-actions">
+      <button class="btn btn--ghost" type="button" id="limpiar">Limpiar</button>
+      <button class="btn" type="button" id="imprimir">Guardar / imprimir</button>
+      <a class="btn btn--ghost" href="../">Volver a la app</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <p class="kicker">BONO · ARCHIVO 40</p>
+    <h1>Guion de <em>Oferta.</em></h1>
+    <p class="sub">Una página para ordenar tu oferta antes de venderla. Complétala con tus palabras; no busques sonar sofisticado, busca ser claro. Se guarda en este dispositivo.</p>
+
+    <div class="field-grid">
+      <div class="field field--full">
+        <label for="promesa">01 · Promesa en una frase</label>
+        <textarea id="promesa" placeholder="Ayudo a [para quién] a [resultado] con [mecanismo], sin [fricción]."></textarea>
+        <p class="help">Que se entienda sin una segunda explicación.</p>
+      </div>
+      <div class="field">
+        <label for="paraquien">02 · Para quién es</label>
+        <textarea id="paraquien" placeholder="Dueños de negocio que ya venden y quieren..."></textarea>
+      </div>
+      <div class="field">
+        <label for="noparaquien">03 · Para quién no es</label>
+        <textarea id="noparaquien" placeholder="Quien busca resultados sin aplicar..."></textarea>
+      </div>
+      <div class="field">
+        <label for="categoria">04 · Categoría</label>
+        <textarea id="categoria" placeholder="No compito con X; compito con Y."></textarea>
+      </div>
+      <div class="field">
+        <label for="prueba">05 · Prueba</label>
+        <textarea id="prueba" placeholder="Caso, dato, demostración, reseña o proceso visible."></textarea>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2><span>06</span>La escalera</h2>
+      <div class="field-grid">
+        <div class="field">
+          <label for="entrada">Entrada</label>
+          <textarea id="entrada" placeholder="Para quién es, qué incluye y cuánto cuesta."></textarea>
+        </div>
+        <div class="field">
+          <label for="principal">Principal</label>
+          <textarea id="principal" placeholder="La opción que quieres vender. Qué incluye y cuánto cuesta."></textarea>
+        </div>
+        <div class="field">
+          <label for="alto">Alto</label>
+          <textarea id="alto" placeholder="El nivel que orienta la comparación. Qué incluye y para quién."></textarea>
+        </div>
+        <div class="field">
+          <label for="condiciones">Condiciones</label>
+          <textarea id="condiciones" placeholder="Forma de pago, tiempos, cupos reales, qué no incluye."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2><span>07</span>El acceso</h2>
+      <div class="field-grid">
+        <div class="field">
+          <label for="criterios">Criterios de encaje</label>
+          <textarea id="criterios" placeholder="Tres señales de que alguien es para tu oferta."></textarea>
+        </div>
+        <div class="field">
+          <label for="siguiente">Siguiente paso</label>
+          <textarea id="siguiente" placeholder="Aplicar, agendar, escribir, reservar..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2><span>08</span>Las tres objeciones</h2>
+      <div class="field-grid">
+        <div class="field">
+          <label for="obj1">“Está caro”</label>
+          <textarea id="obj1" placeholder="Qué pregunta puedes hacer antes de responder."></textarea>
+        </div>
+        <div class="field">
+          <label for="obj2">“Lo tengo que pensar”</label>
+          <textarea id="obj2" placeholder="Qué claridad le falta."></textarea>
+        </div>
+        <div class="field">
+          <label for="obj3">“Lo vi más barato”</label>
+          <textarea id="obj3" placeholder="Qué categoría está comparando."></textarea>
+        </div>
+        <div class="field">
+          <label for="frase">Tu frase de precio</label>
+          <textarea id="frase" placeholder="El precio es... e incluye..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <p class="small-note">Una oferta clara no es la que tiene más elementos. Es la que le permite a tu cliente entender qué compra, por qué contigo y qué pasa después. Vuelve a este guion cuando cambies un precio, una promesa o un nivel.</p>
+    <div class="footer"><span>Expediente 40 · Guion de Oferta</span><span class="saved" id="saved">Se guarda en este dispositivo.</span><span>Leart Group</span></div>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+      const KEY = "expediente40:guion:v1";
+      const ids = ["promesa","paraquien","noparaquien","categoria","prueba","entrada","principal","alto","condiciones","criterios","siguiente","obj1","obj2","obj3","frase"];
+      const $ = (id) => document.getElementById(id);
+      function save() {
+        const data = {};
+        ids.forEach((id) => { data[id] = $(id).value; });
+        try { localStorage.setItem(KEY, JSON.stringify(data)); $("saved").textContent = "Guardado."; } catch (e) {}
+      }
+      function load() {
+        try {
+          const raw = localStorage.getItem(KEY);
+          if (!raw) return;
+          const data = JSON.parse(raw);
+          ids.forEach((id) => { if (data[id] != null) $(id).value = data[id]; });
+        } catch (e) {}
+      }
+      ids.forEach((id) => $(id).addEventListener("input", save));
+      $("limpiar").addEventListener("click", () => {
+        if (!confirm("¿Limpiar todo el guion?")) return;
+        ids.forEach((id) => { $(id).value = ""; });
+        try { localStorage.removeItem(KEY); } catch (e) {}
+        $("saved").textContent = "Guion limpio.";
+      });
+      $("imprimir").addEventListener("click", save);
+      $("imprimir").addEventListener("click", () => window.print());
+      load();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de Precio · Expediente 40</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .calc-wrap { max-width: 1080px; margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px) 80px; }
+    .calc-head { padding: 34px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 30px; }
+    .calc-head h1 { font-size: clamp(36px, 5.6vw, 62px); margin-bottom: 18px; }
+    .calc-grid { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 16px; align-items: start; }
+    .calc-form { border: 1px solid var(--line); background: rgba(16, 26, 36, 0.78); padding: clamp(22px, 3vw, 32px); display: flex; flex-direction: column; gap: 16px; }
+    .calc-form h2 { font-size: 28px; margin-bottom: 3px; }
+    .calc-form p.form-note { color: var(--muted); font-size: 12px; margin: 0 0 4px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field label { color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; }
+    .field input { background: rgba(11, 17, 24, 0.65); border: 1px solid var(--line); color: var(--paper); padding: 12px 13px; font: inherit; font-size: 15px; width: 100%; }
+    .field input:focus { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .field small { color: var(--muted-2); font-size: 11px; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+    .calc-result { border: 1px solid var(--line-strong); background: linear-gradient(145deg, rgba(242, 231, 211, 0.07), rgba(16, 26, 36, 0.8)); padding: clamp(22px, 3vw, 34px); position: relative; }
+    .calc-result::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(232, 182, 84, 0.16); pointer-events: none; }
+    .calc-result > * { position: relative; }
+    .result-kicker { color: var(--red); font-size: 10px; font-weight: 700; letter-spacing: 0.17em; text-transform: uppercase; margin: 0 0 12px; }
+    .result-price { font-family: var(--serif); font-size: clamp(42px, 6vw, 68px); line-height: 0.95; color: var(--gold); margin: 0; font-variant-numeric: tabular-nums; }
+    .result-label { color: var(--muted); font-size: 12px; margin: 8px 0 25px; }
+    .result-rows { border-top: 1px solid var(--line); }
+    .result-row { display: flex; justify-content: space-between; gap: 18px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+    .result-row span:first-child { color: var(--muted); }
+    .result-row span:last-child { color: var(--paper); font-variant-numeric: tabular-nums; text-align: right; }
+    .result-note { color: var(--muted); font-size: 12px; line-height: 1.55; margin: 20px 0 0; }
+    .result-error { color: var(--red); font-size: 12px; margin-top: 12px; }
+    .calc-links { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 25px; font-size: 12px; }
+    .calc-links a { color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--gold-line); padding-bottom: 2px; }
+    .calc-foot { margin-top: 32px; padding: 18px 20px; border-left: 2px solid var(--gold); background: rgba(232, 182, 84, 0.06); color: #d8e0e7; font-size: 13px; }
+    @media (max-width: 800px) { .calc-grid { grid-template-columns: 1fr; } }
+    @media print { body { background: white; color: #111; } .topbar, .calc-links, .form-actions, .calc-foot { display: none !important; } .calc-form, .calc-result { border-color: #bbb; background: white; } .field input { display: none; } .calc-result::before { display: none; } .result-price { color: #111; } .result-row span:first-child, .result-note, .result-label, .result-kicker { color: #444; } .result-row span:last-child { color: #111; } }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Volver a Expediente 40">
+      <span class="brand__mark" aria-hidden="true">E<span>40</span></span>
+      <span class="brand__copy"><strong>EXPEDIENTE 40</strong><small>Calculadora de precio</small></span>
+    </a>
+  </header>
+
+  <main class="calc-wrap">
+    <section class="calc-head">
+      <p class="kicker">HERRAMIENTA · ARCHIVO</p>
+      <h1>¿Tu precio <em>te sostiene?</em></h1>
+      <p class="lead">Un precio no es solo una cifra: es una posición. Esta calculadora te da un <strong>piso sostenible</strong> a partir de tus costos, tu tiempo y el margen que necesitas. No es una promesa de ventas ni incluye impuestos.</p>
+    </section>
+
+    <div class="calc-grid">
+      <section class="calc-form" aria-labelledby="form-title">
+        <p class="kicker">TUS NÚMEROS</p>
+        <h2 id="form-title">Tres datos, <em>una base.</em></h2>
+        <p class="form-note">Todo en pesos colombianos (COP). Si no sabes una cifra, usa un estimado y ajústalo después.</p>
+
+        <div class="field">
+          <label for="costos">Costos directos por proyecto</label>
+          <input id="costos" type="number" min="0" step="1000" inputmode="numeric" placeholder="Ej.: 450000" aria-describedby="costos-help">
+          <small id="costos-help">Materiales, herramientas, software, transporte, terceros.</small>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="horas">Horas de trabajo</label>
+            <input id="horas" type="number" min="0" step="0.5" inputmode="decimal" placeholder="Ej.: 12">
+            <small>Preparación, ejecución y revisiones.</small>
+          </div>
+          <div class="field">
+            <label for="tarifa">Tu tarifa por hora</label>
+            <input id="tarifa" type="number" min="0" step="1000" inputmode="numeric" placeholder="Ej.: 80000">
+            <small>Lo que tu hora debe valer.</small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="margen">Margen que necesitas</label>
+          <input id="margen" type="number" min="0" max="95" step="1" inputmode="numeric" placeholder="Ej.: 25" aria-describedby="margen-help">
+          <small id="margen-help">Porcentaje del precio que debe quedar después de costos y tiempo (0–95).</small>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn--gold" type="button" id="calcular">Calcular <span class="btn__arrow">↗</span></button>
+          <button class="btn btn--ghost" type="button" id="limpiar">Limpiar</button>
+          <button class="btn btn--ghost" type="button" id="imprimir">Guardar / imprimir</button>
+        </div>
+      </section>
+
+      <section class="calc-result" aria-labelledby="result-title" aria-live="polite">
+        <p class="result-kicker">Tu precio mínimo sostenible</p>
+        <p class="result-price" id="result-price">$ —</p>
+        <p class="result-label" id="result-label">Completa los datos para calcular tu piso.</p>
+        <div class="result-rows">
+          <div class="result-row"><span>Costo directo</span><span id="r-directo">$ —</span></div>
+          <div class="result-row"><span>Tu tiempo</span><span id="r-tiempo">$ —</span></div>
+          <div class="result-row"><span>Costo total</span><span id="r-total">$ —</span></div>
+          <div class="result-row"><span>Margen que queda</span><span id="r-margen">—</span></div>
+          <div class="result-row"><span>Precio por hora efectivo</span><span id="r-hora">—</span></div>
+          <div class="result-row"><span>Nivel alto de referencia (1,8×)</span><span id="r-alto">—</span></div>
+        </div>
+        <p class="result-note" id="result-note">El precio mínimo cubre tus costos directos, tu tarifa por hora y el margen que pediste. Si tu precio actual está por debajo, estás subsidiando el trabajo con tu tiempo. Un precio por encima del piso necesita una promesa, una prueba y una experiencia que lo sostengan.</p>
+        <div class="calc-links">
+          <a href="./">Volver a la app</a>
+          <a href="bonos/codice.pdf" target="_blank" rel="noopener">Abrir el Códice</a>
+        </div>
+      </section>
+    </div>
+
+    <p class="calc-foot"><strong>Advertencia:</strong> esta herramienta es una base matemática, no una garantía de ventas ni asesoría tributaria. No incluye impuestos, retenciones ni costos indirectos. Revisa tus números con tu contador y ajusta tu precio a la categoría, a la experiencia y al valor que puedes demostrar.</p>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+      const KEY = "expediente40:calculadora:v1";
+      const fmt = new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 });
+      const $ = (id) => document.getElementById(id);
+      const fields = ["costos", "horas", "tarifa", "margen"];
+
+      function money(n) { return Number.isFinite(n) ? fmt.format(Math.round(n)) : "$ —"; }
+      function read() {
+        return {
+          costos: parseFloat($("costos").value) || 0,
+          horas: parseFloat($("horas").value) || 0,
+          tarifa: parseFloat($("tarifa").value) || 0,
+          margen: parseFloat($("margen").value) || 0
+        };
+      }
+      function save() {
+        const data = {};
+        fields.forEach((f) => { data[f] = $(f).value; });
+        try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+      }
+      function load() {
+        try {
+          const raw = localStorage.getItem(KEY);
+          if (!raw) return;
+          const data = JSON.parse(raw);
+          fields.forEach((f) => { if (data[f] != null) $(f).value = data[f]; });
+        } catch (e) {}
+      }
+      function calculate() {
+        const { costos, horas, tarifa, margen } = read();
+        const tiempo = horas * tarifa;
+        const total = costos + tiempo;
+        const ret = $("result-note");
+        if (margen >= 95) {
+          $("result-price").textContent = "$ —";
+          $("result-label").textContent = "El margen debe ser menor a 95 %.";
+          return;
+        }
+        if (total <= 0) {
+          $("result-price").textContent = "$ —";
+          $("result-label").textContent = "Completa costos, horas y tarifa.";
+          return;
+        }
+        const precio = total / (1 - margen / 100);
+        const margenReal = precio > 0 ? ((precio - total) / precio) * 100 : 0;
+        $("result-price").textContent = money(precio);
+        $("result-label").textContent = "Precio mínimo para cubrir costos, tiempo y el margen del " + margen + " %.";
+        $("r-directo").textContent = money(costos);
+        $("r-tiempo").textContent = money(tiempo);
+        $("r-total").textContent = money(total);
+        $("r-margen").textContent = margenReal.toFixed(1) + " %";
+        $("r-hora").textContent = horas > 0 ? money(precio / horas) : "$ —";
+        $("r-alto").textContent = money(precio * 1.8);
+        ret.textContent = "El precio mínimo cubre tus costos directos, tu tarifa por hora y el margen que pediste. Si tu precio actual está por debajo, estás subsidiando el trabajo con tu tiempo. Un precio por encima del piso necesita una promesa, una prueba y una experiencia que lo sostengan. El nivel alto es solo una referencia: no lo uses si no puedes justificarlo.";
+      }
+      function clear() {
+        fields.forEach((f) => { $(f).value = ""; });
+        try { localStorage.removeItem(KEY); } catch (e) {}
+        $("result-price").textContent = "$ —";
+        $("result-label").textContent = "Completa los datos para calcular tu piso.";
+        ["r-directo", "r-tiempo", "r-total", "r-hora", "r-alto"].forEach((id) => { $(id).textContent = "$ —"; });
+        $("r-margen").textContent = "—";
+      }
+      $("calcular").addEventListener("click", () => { save(); calculate(); });
+      fields.forEach((f) => $(f).addEventListener("input", () => { save(); }));
+      $("limpiar").addEventListener("click", clear);
+      $("imprimir").addEventListener("click", () => window.print());
+      load();
+      if ($("costos").value || $("horas").value || $("tarifa").value) calculate();
+    })();
+  </script>
+</body>
+</html>

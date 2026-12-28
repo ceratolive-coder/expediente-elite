@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kit de Campo · Expediente 40</title>
+  <style>
+    :root { --paper:#f2e7d3; --ink:#191a1a; --ink-soft:#4c463b; --ink-faint:#7d725f; --red:#c74434; --gold:#e8b654; --serif:Georgia,"Times New Roman",serif; --sans:Arial,"Helvetica Neue",Helvetica,sans-serif; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#0b1118; color:var(--ink); font-family:var(--sans); }
+    .bar { position:sticky; top:0; z-index:5; background:#0b1118; color:var(--paper); padding:12px 22px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .bar img { width:30px; height:30px; border:1px solid rgba(232,182,84,.4); }
+    .bar .brand { display:flex; gap:9px; align-items:center; font-family:var(--serif); font-size:14px; letter-spacing:.05em; }
+    .bar button { background:var(--gold); color:var(--ink); border:0; padding:10px 15px; font:inherit; font-size:10px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; cursor:pointer; }
+    .bar a { color:var(--gold); font-size:11px; text-decoration:none; }
+    .sheets { padding:24px 12px 60px; }
+    .sheet { width:210mm; min-height:297mm; margin:0 auto 22px; padding:16mm; background:var(--paper); box-shadow:0 25px 60px rgba(0,0,0,.4); position:relative; page-break-after:always; overflow:hidden; }
+    .sheet:last-child { page-break-after:auto; }
+    .sheet::before { content:""; position:absolute; inset:8mm; border:1px solid rgba(25,26,26,.2); pointer-events:none; }
+    .sheet > * { position:relative; }
+    .kicker { color:var(--red); font-size:8px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; margin:0 0 7px; }
+    .kicker::before { content:""; display:inline-block; width:17px; height:2px; background:var(--red); vertical-align:middle; margin-right:6px; }
+    h1, h2, h3 { font-family:var(--serif); font-weight:400; margin:0; }
+    h1 { font-size:39px; line-height:.98; letter-spacing:-.025em; margin:8px 0 14px; }
+    h1 em { color:var(--red); font-style:italic; }
+    h2 { font-size:25px; line-height:1.05; margin:0 0 10px; }
+    p { font-size:11px; line-height:1.55; color:var(--ink-soft); }
+    .rule { height:1px; background:rgba(25,26,26,.22); margin:14px 0; }
+    .cover { display:flex; flex-direction:column; justify-content:space-between; min-height:255mm; }
+    .cover h1 { font-size:64px; margin:auto 0 0; }
+    .cover .sub { font-size:13px; max-width:70ch; }
+    .cover .meta { display:flex; justify-content:space-between; color:var(--ink-faint); font-size:9px; letter-spacing:.06em; border-top:1px solid rgba(25,26,26,.22); padding-top:9px; margin-top:30px; }
+    .cover .instruction { margin:24px 0; border-left:2px solid var(--red); padding-left:14px; }
+    .cover .instruction p { margin:0; font-size:12px; }
+    .tracker-grid { display:grid; grid-template-columns:repeat(5, 1fr); gap:5mm; margin-top:16px; }
+    .tracker-cell { height:32mm; border:1px solid rgba(25,26,26,.35); padding:5px 6px; position:relative; background:rgba(255,255,255,.18); }
+    .tracker-cell strong { font-family:var(--serif); font-size:20px; font-weight:400; color:var(--ink); display:block; }
+    .tracker-cell span { font-size:7px; color:var(--ink-faint); letter-spacing:.05em; display:block; margin-top:2px; line-height:1.25; }
+    .tracker-cell::after { content:""; width:10px; height:10px; border:1px solid rgba(25,26,26,.35); position:absolute; top:6px; right:6px; }
+    .planner-table { width:100%; border-collapse:collapse; margin-top:12px; }
+    .planner-table th { text-align:left; font-size:8px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); font-weight:700; padding:6px 4px; border-bottom:1px solid rgba(25,26,26,.25); }
+    .planner-table td { border-bottom:1px solid rgba(25,26,26,.2); height:33mm; padding:6px 4px; vertical-align:top; font-size:9px; color:var(--ink-faint); }
+    .planner-table td:first-child { width:20mm; font-family:var(--serif); font-size:18px; color:var(--ink); }
+    .cards { display:grid; grid-template-columns:1fr 1fr; gap:7mm; margin-top:10px; }
+    .ficha { border:1px solid rgba(25,26,26,.35); padding:7mm 7mm 5mm; min-height:116mm; display:flex; flex-direction:column; background:rgba(255,255,255,.18); position:relative; }
+    .ficha::before { content:""; position:absolute; inset:3mm; border:1px solid rgba(25,26,26,.12); pointer-events:none; }
+    .ficha > * { position:relative; }
+    .ficha .day { font-family:var(--serif); font-size:42px; line-height:.9; color:var(--ink); }
+    .ficha .phase { color:var(--red); font-size:8px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; margin:7px 0; }
+    .ficha h3 { font-size:22px; line-height:1.05; margin-bottom:10px; }
+    .ficha p { font-size:11px; line-height:1.45; margin:0; }
+    .ficha .check { margin-top:auto; padding-top:12px; border-top:1px solid rgba(25,26,26,.2); font-size:9px; color:var(--ink-faint); display:flex; justify-content:space-between; }
+    .ficha .check span { display:inline-flex; gap:5px; align-items:center; }
+    .ficha .check i { width:11px; height:11px; border:1px solid rgba(25,26,26,.45); display:inline-block; }
+    .certificate { text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:245mm; }
+    .certificate .seal { width:34mm; height:34mm; border:2px solid var(--red); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--red); font-family:var(--serif); font-size:15px; letter-spacing:.05em; margin-bottom:12mm; transform:rotate(-6deg); }
+    .certificate h1 { font-size:42px; margin-bottom:6mm; }
+    .certificate .name { font-family:var(--serif); font-size:32px; border-bottom:1px solid rgba(25,26,26,.35); min-width:105mm; padding:0 10px 3px; margin:0 0 8mm; color:var(--ink-faint); }
+    .certificate p { max-width:105mm; margin:0 auto 9mm; font-size:12px; }
+    .certificate .sign { display:flex; gap:20mm; margin-top:14mm; color:var(--ink-faint); font-size:9px; }
+    .certificate .sign span { display:block; border-top:1px solid rgba(25,26,26,.35); width:50mm; padding-top:5px; }
+    .print-note { color:var(--ink-faint); font-size:9px; margin-top:8px; }
+    @page { size: A4; margin: 0; }
+    @media print {
+      html, body { background:#fff; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+      .bar { display:none !important; }
+      .sheets { padding:0; }
+      .sheet { box-shadow:none; margin:0; width:210mm; height:297mm; min-height:297mm; overflow:hidden; }
+    }
+    @media (max-width: 820px) {
+      .sheet { width:100%; min-height:auto; padding:24px; }
+      .tracker-grid { grid-template-columns:repeat(2, 1fr); }
+      .cards { grid-template-columns:1fr; }
+      .ficha { min-height:auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <div class="brand"><img src="icon-192.png" alt=""> EXPEDIENTE 40 · KIT DE CAMPO</div>
+    <div><a href="../app/">Volver a la app</a> &nbsp; <button type="button" onclick="window.print()">Guardar / imprimir</button></div>
+  </header>
+
+  <main class="sheets" id="sheets">
+    <section class="sheet cover">
+      <div>
+        <p class="kicker">ADD-ON 02 · ARCHIVO 40</p>
+        <h1>Kit de <em>Campo.</em></h1>
+        <p class="sub">Cuarenta fichas para tu pared, un mapa de 40 días, un planner de enfoque semanal y un certificado de cierre. Lo digital sirve para ejecutar; lo que ves en la pared sirve para no olvidar que empezaste.</p>
+        <div class="instruction">
+          <p><strong>Cómo usarlo:</strong> imprime en A4. Pega el mapa en un lugar visible. Recorta o dobla las fichas: una por día. Marca el día cuando cumplas la misión. El planner se llena cada domingo o lunes.</p>
+        </div>
+      </div>
+      <div class="meta"><span>EXPEDIENTE 40 · KIT DE CAMPO</span><span>40 días · 4 fases</span><span>LEART GROUP · 2026</span></div>
+    </section>
+
+    <section class="sheet">
+      <p class="kicker">MAPA DE CAMPO</p>
+      <h2>40 días a la vista.</h2>
+      <p>Marca cada día cumplido. No busques tenerlo perfecto; busca no perder el hilo. Si un día se cae, vuelve al siguiente.</p>
+      <div class="tracker-grid" id="tracker"></div>
+      <p class="print-note">Consejo: imprime esta página en A3 si quieres más espacio para escribir; en A4 funciona igual.</p>
+    </section>
+
+    <section class="sheet">
+      <p class="kicker">ENFOQUE SEMANAL</p>
+      <h2>Una semana, un foco.</h2>
+      <p>Completa una fila cada semana. El foco es una sola cosa; la acción es lo que harás; la métrica es cómo sabrás si funcionó.</p>
+      <table class="planner-table" id="planner">
+        <thead><tr><th>Semana</th><th>Foco</th><th>Acción</th><th>Métrica</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <div id="cards-container"></div>
+
+    <section class="sheet">
+      <div class="certificate">
+        <div class="seal">40<br>DÍAS</div>
+        <p class="kicker">CERTIFICADO DE CIERRE</p>
+        <h1>Terminaste tu <em>expediente.</em></h1>
+        <div class="name">Nombre</div>
+        <p>Completó los 40 días de Expediente 40: diagnóstico, precio, acceso y pertenencia. No se trata de haberlo hecho perfecto; se trata de haber construido un sistema y de haber vuelto a él.</p>
+        <div class="sign"><div><span>Fecha</span></div><div><span>Firma</span></div></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (async function () {
+      "use strict";
+      let data;
+      try {
+        const r = await fetch("../app/data/days.json", { cache: "no-store" });
+        data = await r.json();
+      } catch (e) {
+        document.getElementById("tracker").innerHTML = '<p>No se pudieron cargar los días. Abre esta página desde un servidor local.</p>';
+        return;
+      }
+      const days = data.days.slice().sort((a, b) => a.day - b.day);
+      const phaseName = {};
+      data.phases.forEach((p) => { phaseName[p.number] = p.name; });
+
+      const tracker = document.getElementById("tracker");
+      tracker.innerHTML = days.map((d) => `
+        <div class="tracker-cell">
+          <strong>${String(d.day).padStart(2, "0")}</strong>
+          <span>${d.title}</span>
+        </div>`).join("");
+
+      const tbody = document.querySelector("#planner tbody");
+      tbody.innerHTML = [
+        ["01", "Días 1–7 · El Diagnóstico"],
+        ["02", "Días 8–14 · Del diagnóstico al precio"],
+        ["03", "Días 15–21 · Conversación de precio"],
+        ["04", "Días 22–28 · El acceso"],
+        ["05", "Días 29–35 · Pertenencia"],
+        ["06", "Días 36–40 · Lanzamiento y cierre"]
+      ].map(([n, label]) => `<tr><td>${n}</td><td>${label}<br><br></td><td></td><td></td></tr>`).join("");
+
+      const container = document.getElementById("cards-container");
+      for (let i = 0; i < days.length; i += 4) {
+        const chunk = days.slice(i, i + 4);
+        const page = document.createElement("section");
+        page.className = "sheet";
+        page.innerHTML = `<p class="kicker">FICHAS DE CAMPO · ${String(i + 1).padStart(2, "0")}–${String(Math.min(i + 4, days.length)).padStart(2, "0")}</p>
+          <h2>Una ficha por día.</h2>
+          <div class="cards">${chunk.map((d) => `
+            <article class="ficha">
+              <div class="day">${String(d.day).padStart(2, "0")}</div>
+              <div class="phase">Fase ${String(d.phase).padStart(2, "0")} · ${phaseName[d.phase] || ""}</div>
+              <h3>${d.title}</h3>
+              <p>${d.principle}</p>
+              <div class="check"><span><i></i> Cumplido</span><span>Expediente 40</span></div>
+            </article>`).join("")}</div>`;
+        container.appendChild(page);
+      }
+    })();
+  </script>
+</body>
+</html>
