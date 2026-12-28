@@ -35,9 +35,9 @@
       "why": "Si tu oferta no envía una señal clara de categoría, el cliente no se queda sin información: usa el precio como atajo. Y si el precio es el único dato, casi siempre vas a parecer caro o barato, nunca la opción correcta.",
       "mission": "Escribe tus 5 últimas ventas o prospectos y, al lado, por qué te eligieron. Si no lo sabes, anota la razón que crees. Marca en cuáles el precio fue el tema principal.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mis 5 últimas ventas o prospectos",
+        "Por qué me eligieron (o por qué creo que me eligieron)",
+        "¿En cuáles el precio fue el tema principal?"
       ],
       "resource": {
         "label": "Códice · página 2",
@@ -57,9 +57,9 @@
       "why": "Nombrar el síntoma evita que trates de arreglar el precio cuando el problema está en la categoría. Un descuento tapa el síntoma; una señal clara cambia la conversación.",
       "mission": "Marca los síntomas que reconoces y escribe un ejemplo real de cada uno. No busques quedar bien: busca el patrón.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Síntomas que reconozco en mi negocio",
+        "Un ejemplo real de cada síntoma",
+        "El patrón que se repite"
       ],
       "resource": {
         "label": "Códice · página 2",
@@ -79,9 +79,9 @@
       "why": "La conversación de “está caro” suele ser una conversación sobre información. Si el cliente no puede ver el valor, usar el precio es una decisión racional.",
       "mission": "Elige 3 clientes o prospectos. Escribe tres cosas: qué creían que compraban, qué les preocupaba y qué señal los convenció (o los frenó).",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Los 3 clientes o prospectos",
+        "Qué creían que compraban y qué les preocupaba",
+        "Qué señal los convenció o los frenó"
       ],
       "resource": {
         "label": "Diario de archivo",
@@ -101,9 +101,9 @@
       "why": "Si vendes el proceso, compites con quien hace un proceso parecido. Si vendes el cambio de estado, compites por el resultado y por la confianza de que puedes entregarlo.",
       "mission": "Escribe dos columnas: “lo que entrego” y “lo que mi cliente puede dejar de ser o llegar a ser”. Traduce tu servicio a una frase de resultado.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Lo que entrego",
+        "Lo que mi cliente deja de ser o llega a ser",
+        "Mi frase de resultado"
       ],
       "resource": {
         "label": "Plantilla de promesa",
@@ -123,9 +123,9 @@
       "why": "Si no eliges categoría, el cliente elige por ti: la más obvia, la del precio. La categoría define el set de comparación, el lenguaje y el tipo de cliente que se sienta llamado.",
       "mission": "Completa esta frase: “No compito con ______; compito con ______”. Luego escribe la categoría que quieres ocupar en la mente de tu cliente.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "No compito con…",
+        "Compito con…",
+        "La categoría que quiero ocupar"
       ],
       "resource": {
         "label": "Códice · página 4",
@@ -145,9 +145,9 @@
       "why": "Tu promesa es la primera señal de categoría. Si es vaga, el cliente rellena el vacío con sus suposiciones; casi siempre, las más baratas.",
       "mission": "Reescribe tu promesa en una frase con esta estructura: “Ayudo a ______ a ______, con ______, sin ______”. Cámbiala tres veces y quédate con la más específica.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Versión 1 de mi promesa",
+        "Versión 2 de mi promesa",
+        "La versión más específica (me quedo con…)"
       ],
       "resource": {
         "label": "Plantilla",
@@ -167,9 +167,9 @@
       "why": "Las ofertas mejoran por iteraciones pequeñas y constantes, no por un cambio total cada lunes. Un foco por semana te da evidencia para la siguiente decisión.",
       "mission": "Escribe una página: qué viste, qué te incomodó y cuál será tu único foco para la semana 2. Anota una acción concreta para mañana.",
       "diary": [
-        "Lo que funcionó esta semana…",
-        "Lo que me frenó…",
-        "Mi único foco para la próxima semana…"
+        "Qué vi esta semana",
+        "Qué me incomodó",
+        "Mi único foco para la semana 2 + acción de mañana"
       ],
       "resource": {
         "label": "Enfoque semanal",
@@ -189,9 +189,9 @@
       "why": "Sin prueba, tu promesa es una aspiración. El cliente necesita algo que pueda mostrarle a su propia desconfianza.",
       "mission": "Haz un inventario de tus pruebas. Luego crea una nueva: un caso breve de un cliente, un resultado medible o una demostración pública de tu proceso.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Inventario de mis pruebas actuales",
+        "Nueva prueba: caso, dato o demostración",
+        "Cómo la voy a conseguir esta semana"
       ],
       "resource": {
         "label": "Códice · página 9",
@@ -211,9 +211,9 @@
       "why": "Bajar el precio para cerrar una venta suele trasladar el problema al futuro: más trabajo, menos margen, más prisa. Es mejor descubrirlo ahora que después de tres meses.",
       "mission": "Calcula: ingresos por proyecto, horas de trabajo, costos directos, margen que necesitas. Escribe tu precio mínimo sostenible y compáralo con el actual.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Ingresos por proyecto, horas y costos directos",
+        "Mi precio mínimo sostenible",
+        "Mi precio actual frente a ese mínimo"
       ],
       "resource": {
         "label": "Calculadora de precio",
@@ -233,9 +233,9 @@
       "why": "El archivo no sirve si no se puede consultar. Un diagnóstico claro es la base para discutir precio sin improvisar.",
       "mission": "Escribe una página de diagnóstico con: cliente, promesa, categoría, síntoma principal, prueba más fuerte y precio mínimo. Añade una frase: “Lo que voy a dejar de hacer es…”.",
       "diary": [
-        "Mi cliente ideal es…",
-        "La señal que más necesito corregir es…",
-        "Mi decisión para la fase de precio es…"
+        "Cliente, promesa y categoría",
+        "Síntoma principal, prueba más fuerte y precio mínimo",
+        "Lo que voy a dejar de hacer"
       ],
       "resource": {
         "label": "Plantilla de diagnóstico",
@@ -255,9 +255,9 @@
       "why": "Si tu precio es coherente con la experiencia, el cliente lo vive como parte de lo que recibe. Si es incoherente, aparece la duda: “si es tan bueno, ¿por qué es tan barato?” o “si es tan caro, ¿por qué no se siente así?”.",
       "mission": "Escribe qué expectativa crea tu precio hoy y describe una experiencia concreta de tu entrega que la sostenga o la contradiga. Si no tienes evidencia, anota lo que deberías cambiar.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Qué expectativa crea mi precio hoy",
+        "Una experiencia que la sostiene o la contradice",
+        "Qué debería cambiar si no tengo evidencia"
       ],
       "resource": {
         "label": "Códice · página 4",
@@ -277,9 +277,9 @@
       "why": "Bajar el precio para cerrar una venta suele trasladar el problema al futuro: más trabajo, menos margen, más prisa. Es mejor descubrirlo ahora que después de tres meses.",
       "mission": "Calcula: ingresos por proyecto, horas de trabajo, costos directos y margen que necesitas. Escribe tu precio mínimo sostenible y compáralo con el actual.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Ingresos, horas y costos directos",
+        "Mi precio mínimo sostenible",
+        "Mi precio actual frente a ese mínimo"
       ],
       "resource": {
         "label": "Calculadora de Precio",
@@ -299,9 +299,9 @@
       "why": "Tres niveles bien diseñados te permiten atender a clientes distintos sin destruir tu precio. Si todos los niveles ofrecen lo mismo, no hay escalera; hay ruido.",
       "mission": "Diseña tres niveles: entrada, principal y alto. Para cada uno escribe: para quién es, qué incluye, qué no incluye y una frase que lo distinga.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Nivel de entrada: para quién, qué incluye y qué no",
+        "Nivel principal: para quién, qué incluye y qué no",
+        "Nivel alto: para quién, qué incluye y qué no"
       ],
       "resource": {
         "label": "Códice · página 4",
@@ -321,9 +321,9 @@
       "why": "El ancla ayuda al cliente a entender qué es “mucho” y qué es “suficiente” en tu categoría. También te obliga a pensar si tu nivel principal está bien posicionado.",
       "mission": "Crea un nivel ancla con una frase que lo justifique. Escribe qué incluye y para quién es; no lo pongas solo para parecer caro.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi nivel ancla",
+        "Qué incluye y para quién es",
+        "La frase que lo justifica"
       ],
       "resource": {
         "label": "Plantilla",
@@ -343,9 +343,9 @@
       "why": "Un descuento mal usado entrena a tu cliente a no pagar tu precio. La escasez y el acceso pierden valor cuando se convierten en un gesto de desesperación.",
       "mission": "Decide cuándo y cómo darás una condición especial. Escribe la razón, el límite y qué recibes a cambio (si aplica). Si no puedes explicarlo en una frase, no lo hagas.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi condición especial",
+        "La razón y el límite",
+        "Qué recibo a cambio (si aplica)"
       ],
       "resource": {
         "label": "Guion",
@@ -365,9 +365,9 @@
       "why": "Tu tono también es una señal. Si tú mismo tratas el precio como una molestia, el cliente lo tratará igual.",
       "mission": "Escribe y ensaya tu frase para decir el precio. Grábate una vez. Observa si te disculpas, si lo bajas antes de tiempo o si llenas el silencio.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi frase para decir el precio",
+        "¿Me disculpé, lo bajé o llené el silencio?",
+        "Qué corrijo y cómo lo digo de nuevo"
       ],
       "resource": {
         "label": "Guion de Oferta",
@@ -387,9 +387,9 @@
       "why": "Discutir con una objeción la convierte en una pelea; explorarla la convierte en una conversación. La objeción no es el enemigo: la confusión sí.",
       "mission": "Escribe una respuesta honesta para cada una de las tres objeciones. Por cada una, anota una pregunta que te ayude a entender qué hay detrás.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Objeción 1: respuesta y pregunta",
+        "Objeción 2: respuesta y pregunta",
+        "Objeción 3: respuesta y pregunta"
       ],
       "resource": {
         "label": "Guion de Oferta",
@@ -409,9 +409,9 @@
       "why": "Si no preguntas, nunca sabrás si el problema es el precio o la historia que lo acompaña. Las tres conversaciones te dan una hipótesis que puedes probar.",
       "mission": "Habla con 3 prospectos. Presenta tu precio y registra su primera reacción, la objeción principal y qué pregunta te hicieron. No cierres todavía.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Prospecto 1: reacción, objeción y pregunta",
+        "Prospecto 2: reacción, objeción y pregunta",
+        "Prospecto 3: reacción, objeción y pregunta"
       ],
       "resource": {
         "label": "Registro de prueba",
@@ -431,9 +431,9 @@
       "why": "Las ofertas mejoran por iteraciones pequeñas y constantes. Un foco por semana te da evidencia para la siguiente decisión.",
       "mission": "Revisa tus números y conversaciones. Escribe una página: qué funcionó, qué se trabó y cuál será tu único foco para la semana 3. Anota una acción concreta para mañana.",
       "diary": [
-        "Lo que funcionó esta semana…",
-        "Lo que me frenó…",
-        "Mi único foco para la próxima semana…"
+        "Qué funcionó",
+        "Qué se trabó",
+        "Mi único foco para la semana 3 + acción de mañana"
       ],
       "resource": {
         "label": "Enfoque semanal",
@@ -453,9 +453,9 @@
       "why": "Un precio que no puedes defender en voz alta es un precio que vas a bajar en la primera objeción. La decisión de hoy es el cimiento de la fase de acceso.",
       "mission": "Escribe tu precio final, tus condiciones y tu argumento en una frase. Añade: “Lo que no voy a hacer para cerrar una venta es…”. Prepárate para la fase de acceso.",
       "diary": [
-        "Mi precio final es…",
-        "La condición que lo sostiene es…",
-        "Lo que no voy a hacer para cerrar es…"
+        "Mi precio final y condiciones",
+        "Mi argumento en una frase",
+        "Lo que no voy a hacer para cerrar una venta"
       ],
       "resource": {
         "label": "Plantilla",
@@ -475,9 +475,9 @@
       "why": "La escasez funciona cuando el cliente entiende que hay una razón. Si el límite es falso, la venta se sostiene en una mentira que tarde o temprano se cobra en confianza.",
       "mission": "Escribe un límite real de tu negocio (tiempo, cupos, capacidad o requisito) y explica en una frase por qué existe. Si no encuentras ninguno, anota cuál deberías diseñar.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi límite real",
+        "Por qué existe (en una frase)",
+        "Si no tengo uno: cuál debería diseñar"
       ],
       "resource": {
         "label": "Códice · página 5",
@@ -497,9 +497,9 @@
       "why": "Cuando tu límite es real, no tienes que defenderlo con teatro: lo explicas. El cliente no compra “porque queda poco”; compra porque entiende que hay una razón.",
       "mission": "Define tus cuatro límites posibles. Elige los dos que sí puedes cumplir y escribe por qué existen. Descarta los que no puedas sostener.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mis cuatro límites posibles",
+        "Los dos que puedo sostener y por qué",
+        "Los que descarto"
       ],
       "resource": {
         "label": "Códice · página 5",
@@ -519,9 +519,9 @@
       "why": "Un límite falso te da una venta y te quita una reputación. Un límite real te obliga a diseñar mejor tu negocio, pero también te da clientes que respetan tu proceso.",
       "mission": "Detecta una táctica de escasez que usas o has usado y que no puedes sostener. Escríbela y decide cómo reemplazarla por un límite real o eliminarla.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "La táctica de escasez que no puedo sostener",
+        "Cómo la reemplazo o la elimino",
+        "Cómo se lo explico a un cliente"
       ],
       "resource": {
         "label": "Diario de archivo",
@@ -541,9 +541,9 @@
       "why": "El acceso es parte del producto. Si cualquiera entra sin condiciones, el cliente recibe menos de lo que prometiste; si el filtro es caprichoso, se siente una arrogancia innecesaria.",
       "mission": "Escribe 3 criterios de admisión y 3 de exclusión. Para cada uno, anota una señal observable (no una intuición).",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "3 criterios de admisión + su señal observable",
+        "3 criterios de exclusión + su señal observable",
+        "Qué miraría primero al aplicar"
       ],
       "resource": {
         "label": "Códice · página 6",
@@ -563,9 +563,9 @@
       "why": "La aplicación te ahorra tiempo, pero sobre todo protege al cliente de comprar algo que no era para él. Un buen filtro también es una buena venta.",
       "mission": "Diseña 5 preguntas de aplicación: problema, objetivo, contexto, compromiso y presupuesto o capacidad. Escríbelas y pide a alguien que las responda como si fuera un cliente.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mis 5 preguntas de aplicación",
+        "Las respuestas de mi cliente de prueba",
+        "Qué cambiaría después de leerlas"
       ],
       "resource": {
         "label": "Plantilla",
@@ -585,9 +585,9 @@
       "why": "El entusiasmo de la compra dura poco. Lo que sostiene la relación es la claridad del siguiente paso. Un cliente que no sabe qué hacer después de pagar se arrepiente o se pierde.",
       "mission": "Diseña tu bienvenida: un mensaje, los siguientes pasos, las expectativas y una fecha. Envíatelo a ti mismo y cronometra cuánto tarda en entenderse.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi mensaje de bienvenida",
+        "Pasos, expectativas y fecha",
+        "¿Cuánto tardó en entenderse?"
       ],
       "resource": {
         "label": "Checklist",
@@ -607,9 +607,9 @@
       "why": "Si cambias el filtro cada vez que alguien se molesta, terminas sin criterio. Si no lo cambias nunca, terminas con clientes que no encajan. Una variable por semana es suficiente.",
       "mission": "Revisa tus decisiones de acceso: qué funcionó, qué se trabó, qué señal deberías escuchar mejor. Escribe un foco para la semana 4 y una acción concreta.",
       "diary": [
-        "Lo que funcionó esta semana…",
-        "Lo que me frenó…",
-        "Mi único foco para la próxima semana…"
+        "Qué funcionó",
+        "Qué se trabó y qué señal debo escuchar",
+        "Mi foco para la semana 4 + acción de mañana"
       ],
       "resource": {
         "label": "Enfoque semanal",
@@ -629,9 +629,9 @@
       "why": "Un “no” claro deja la puerta abierta para el momento correcto. Un “sí” irresponsable la cierra para todos.",
       "mission": "Escribe una respuesta para rechazar a alguien que no encaja: agradece, explica el criterio en una frase y sugiere un siguiente paso útil. Evita justificar de más.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi respuesta para decir no",
+        "El criterio en una frase",
+        "El siguiente paso útil que ofrezco"
       ],
       "resource": {
         "label": "Guion",
@@ -651,9 +651,9 @@
       "why": "La lista de espera te da información antes de abrir la puerta. También te ayuda a no vender cuando todavía no puedes entregar bien.",
       "mission": "Diseña una lista de espera: qué prometes, qué pides y cuándo avisas. Escribe el mensaje con el que invitarías a alguien a entrar.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Qué prometo",
+        "Qué pido",
+        "Cuándo aviso + mi mensaje de invitación"
       ],
       "resource": {
         "label": "Plantilla",
@@ -673,9 +673,9 @@
       "why": "El acceso es lo que separa una oferta premium de una oferta que intenta vender a todo el mundo. Un sistema claro también te da tranquilidad para decir no.",
       "mission": "Resume en una página: límite real, criterios, proceso, bienvenida y respuesta al “no”. Prepárate para la fase de pertenencia.",
       "diary": [
-        "Mi límite real es…",
-        "La señal de encaje más importante es…",
-        "La bienvenida que voy a dar es…"
+        "Límite real, criterios y proceso",
+        "Bienvenida y respuesta al no",
+        "Lo que ajusto antes de abrir"
       ],
       "resource": {
         "label": "Plantilla",
@@ -695,9 +695,9 @@
       "why": "El código reduce la comparación. Cuando alguien se reconoce en tu forma de trabajar, deja de mirar solo el precio; empieza a mirar si pertenece.",
       "mission": "Escribe tres rituales y tres formas de hablar de tu marca. Luego anota una cosa que tu marca no hace nunca, aunque el mercado la celebre.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Tres rituales de mi marca",
+        "Tres formas de hablar de mi marca",
+        "Algo que mi marca no hace nunca"
       ],
       "resource": {
         "label": "Códice · página 8",
@@ -717,9 +717,9 @@
       "why": "Un manifiesto te da un lugar desde el cual decidir. Cuando llega una oportunidad que no encaja, puedes identificar si estás traicionando tu código o si simplemente no es el momento.",
       "mission": "Escribe tu manifiesto en cinco líneas: qué crees, qué rechazas, cómo trabajas, a quién sirves y qué prometes. Luego léelo en voz alta y elimina lo que suene a folleto.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mis cinco líneas del manifiesto",
+        "Lo que suena a folleto y eliminé",
+        "Mi manifiesto en una frase"
       ],
       "resource": {
         "label": "Plantilla",
@@ -739,9 +739,9 @@
       "why": "El cliente no puede leer tu intención; lee lo que ve. Una señal visible y coherente reduce el esfuerzo de creer en ti.",
       "mission": "Elige una señal para tu web, una para tus redes y una para tus ventas. Revisa cada una: ¿comunica la misma categoría y el mismo código?",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "La señal de mi web",
+        "La señal de mis redes",
+        "La señal de mis ventas: ¿comunican lo mismo?"
       ],
       "resource": {
         "label": "Checklist",
@@ -761,9 +761,9 @@
       "why": "La comunidad convierte el programa en una práctica compartida. También te da información valiosa para mejorar el producto y para conocerte con tus clientes.",
       "mission": "Diseña tu comunidad: reglas, día de tu tip semanal, una pregunta abierta y un primer tema. Escribe el mensaje de bienvenida que publicarías hoy.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Las reglas de mi comunidad",
+        "Día del tip, pregunta abierta y primer tema",
+        "Mi mensaje de bienvenida"
       ],
       "resource": {
         "label": "Comunidad de WhatsApp",
@@ -783,9 +783,9 @@
       "why": "La confianza se construye en la repetición. Un ritual pequeño pero sostenible vale más que una explosión de actividad que no puedes mantener.",
       "mission": "Revisa la comunidad: qué funcionó, qué se atascó y qué puedes hacer el próximo lunes. Define el día y la hora de tu ritual semanal y anótalos en tu calendario.",
       "diary": [
-        "Lo que funcionó esta semana…",
-        "Lo que me frenó…",
-        "Mi único foco para la próxima semana…"
+        "Qué funcionó en la comunidad",
+        "Qué se atascó",
+        "Día y hora de mi ritual + foco de la semana"
       ],
       "resource": {
         "label": "Enfoque semanal",
@@ -805,9 +805,9 @@
       "why": "La siguiente oferta bien diseñada es una forma de cuidar al cliente y de construir un negocio más estable. No se trata de vender por vender; se trata de tener un lugar al que ir cuando el cliente quiere más.",
       "mission": "Diseña tu escalera: Códice → oferta de entrada → oferta principal → oferta alta. Escribe para cada paso: para quién es, qué logra y cuál es el precio. Luego decide a quién le ofrecerás el siguiente paso esta semana.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi escalera: entrada, principal y alta",
+        "Para quién es cada paso, qué logra y su precio",
+        "A quién le ofrezco el siguiente paso esta semana"
       ],
       "resource": {
         "label": "Códice · página 7",
@@ -827,9 +827,9 @@
       "why": "Un lanzamiento ordenado reduce la improvisación y te da datos. Si sabes qué contaste, a quién y cuándo, puedes aprender de la respuesta.",
       "mission": "Planifica 7 días de lanzamiento: tres piezas de contenido, dos conversaciones directas, un mensaje a tu comunidad y un día de cierre. Escribe el calendario y la acción principal de cada día.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi calendario de 7 días",
+        "Tres piezas, dos conversaciones y un mensaje a la comunidad",
+        "El día de cierre y la acción principal de cada día"
       ],
       "resource": {
         "label": "Calendario",
@@ -849,9 +849,9 @@
       "why": "Medir sin obsesionarte te da libertad. Si un número no está bien, cambias una variable; no te sientes mal contigo ni con tu proyecto.",
       "mission": "Define cinco métricas: una de oferta, una de precio, una de acceso, una de pertenencia y una de conversión. Para cada una, anota cómo la vas a medir y cuándo la vas a revisar.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mis cinco métricas",
+        "Cómo voy a medir cada una",
+        "Cuándo las voy a revisar"
       ],
       "resource": {
         "label": "Tablero",
@@ -871,9 +871,9 @@
       "why": "Un sistema sin mantenimiento se convierte en un recuerdo. La rutina semanal es lo que convierte una decisión en una práctica.",
       "mission": "Escribe tu rutina semanal de revisión: cuándo revisas números, cuándo hablas con clientes, cuándo publicas, cuándo cuidas la comunidad. Bloquea esos espacios en tu calendario para las próximas cuatro semanas.",
       "diary": [
-        "Hoy ejecuté…",
-        "Lo que puede sabotearme…",
-        "Cómo voy a responder…"
+        "Mi rutina semanal de revisión",
+        "Los espacios bloqueados en mi calendario",
+        "Qué hago si se me cae la rutina"
       ],
       "resource": {
         "label": "Planner",
@@ -893,9 +893,9 @@
       "why": "El valor de un método se mide en lo que te permite hacer después. Este es el momento de elegir el siguiente foco, no de esperar a sentirte listo.",
       "mission": "Escribe tu plan de 7 días: una decisión, una conversación, una pieza de contenido y una revisión. Luego escribe tu próximo foco: ¿qué vas a construir en los siguientes 40 días?",
       "diary": [
-        "Lo que más cambió en mí…",
-        "Lo que quiero sostener…",
-        "Mi próximo expediente es…"
+        "Mi plan de 7 días",
+        "Mi próxima decisión y conversación",
+        "Mi foco para los próximos 40 días"
       ],
       "resource": {
         "label": "Plantilla",

@@ -405,6 +405,7 @@ h3 { font-size: 21px; line-height: 1.15; }
 .sheet .block--mission p { color: var(--paper); font-family: var(--serif); font-size: 19px; line-height: 1.42; }
 .sheet .resource-line { display: inline-flex; align-items: center; gap: 8px; color: var(--gold); font-size: 12px; }
 .sheet .diary { display: flex; flex-direction: column; gap: 10px; margin-top: 13px; }
+.sheet .diary__hint { margin: 5px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
 .sheet .diary label { display: flex; flex-direction: column; gap: 5px; color: var(--muted); font-size: 10px; letter-spacing: 0.09em; text-transform: uppercase; }
 .sheet .diary textarea {
   width: 100%;

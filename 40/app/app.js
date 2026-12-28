@@ -358,10 +358,11 @@
       ${resource}
       <div class="block">
         <p class="block__label">Diario de archivo</p>
+        <p class="diary__hint">Tres preguntas atadas a la misión de hoy. Se guardan en este dispositivo.</p>
         <div class="diary">
           ${prompts.map((prompt, i) => `
             <label>${escapeHtml(prompt)}
-              <textarea data-journal="${i}" placeholder="Escribe sin editar…">${escapeHtml(journal[i] || "")}</textarea>
+              <textarea data-journal="${i}" placeholder="Escribe tu respuesta…">${escapeHtml(journal[i] || "")}</textarea>
             </label>`).join("")}
         </div>
       </div>

@@ -2130,3 +2130,51 @@ strong {
     transform: none;
   }
 }
+
+/* Barra de lanzamiento de Expediente 40 */
+.launch-bar {
+  background: var(--gold);
+  color: var(--ink);
+}
+.launch-bar__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.8rem;
+  padding-block: 0.62rem;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+}
+.launch-bar__tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.48rem;
+  background: var(--red);
+  color: #fff;
+  font-size: 0.56rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.launch-bar p {
+  flex: 1 1 260px;
+  margin: 0;
+}
+.launch-bar a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--ink);
+  white-space: nowrap;
+}
+.launch-bar a:hover {
+  color: var(--red-2);
+  border-bottom-color: var(--red-2);
+}
+@media (max-width: 640px) {
+  .launch-bar__inner {
+    font-size: 0.64rem;
+    padding-block: 0.5rem;
+  }
+}
