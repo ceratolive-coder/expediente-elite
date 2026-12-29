@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0B1118">
+  <title>Expediente Élite · Elige por dónde entrar</title>
+  <meta name="description" content="Expediente 40 y el Códice de Posicionamiento Premium. Elige por dónde entrar.">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+  <style>
+    .bio-page {
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse 70% 50% at 85% -5%, rgba(232, 182, 84, 0.15), transparent 62%),
+        radial-gradient(ellipse 55% 45% at 0% 100%, rgba(70, 105, 140, 0.18), transparent 70%),
+        var(--bg);
+      padding: clamp(1.5rem, 4vw, 2.6rem) var(--gutter) 3rem;
+    }
+    .bio-wrap { width: min(680px, 100%); margin: 0 auto; }
+    .bio-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: clamp(2.4rem, 7vw, 4.4rem); }
+    .bio-top .brand { color: var(--paper); text-decoration: none; }
+    .bio-top .brand-name { font-family: var(--serif); }
+    .bio-kicker { font-family: var(--sans); font-size: .66rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+    .bio-title { font-family: var(--serif); font-size: clamp(2.65rem, 9vw, 4rem); line-height: 1.02; font-weight: 400; color: var(--paper); margin: 0 0 1.1rem; }
+    .bio-title em { color: var(--gold); }
+    .bio-lead { font-size: 1.02rem; line-height: 1.65; color: var(--muted); max-width: 52ch; margin: 0 0 clamp(1.8rem, 5vw, 2.8rem); }
+    .bio-card {
+      display: block;
+      position: relative;
+      padding: clamp(1.4rem, 4vw, 2rem);
+      margin-bottom: 1rem;
+      border: 1px solid var(--line-2);
+      background: rgba(17, 24, 32, 0.86);
+      color: var(--paper);
+      text-decoration: none;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease;
+    }
+    .bio-card:hover { transform: translateY(-3px); border-color: var(--gold-line); background: rgba(21, 33, 46, 0.95); }
+    .bio-card--product { border-color: var(--gold-line); background: linear-gradient(135deg, rgba(232,182,84,.13), rgba(17,24,32,.9)); }
+    .bio-card__tag { display: inline-block; font-family: var(--sans); font-size: .58rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold-line); padding: .28rem .5rem; margin-bottom: .9rem; }
+    .bio-card__tag--red { color: #f08b7c; border-color: rgba(192, 57, 43, .55); }
+    .bio-card h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.8rem, 5vw, 2.3rem); line-height: 1.08; margin: 0 0 .6rem; }
+    .bio-card p { font-size: .93rem; line-height: 1.6; color: var(--muted); margin: 0 0 1rem; }
+    .bio-card__meta { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; font-family: var(--sans); font-size: .62rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+    .bio-card__cta { display: inline-flex; align-items: center; gap: .55rem; font-family: var(--sans); font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); background: var(--gold); padding: .82rem 1rem; }
+    .bio-card__cta--ghost { background: transparent; color: var(--gold); border: 1px solid var(--gold-line); }
+    .bio-foot { margin-top: 2rem; padding-top: 1.3rem; border-top: 1px solid var(--line); font-family: var(--sans); font-size: .7rem; line-height: 1.8; color: var(--muted-2); }
+    .bio-foot a { color: var(--muted); }
+    .bio-foot a:hover { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <main class="bio-page">
+    <div class="bio-wrap">
+      <div class="bio-top">
+        <a class="brand" href="../" aria-label="Expediente Élite — inicio">
+          <img src="../assets/img/marca-expediente-elite.svg" width="34" height="34" alt="">
+          <span class="brand-text">
+            <span class="brand-name">EXPEDIENTE ÉLITE</span>
+            <span class="brand-sub">Archivo desclasificado</span>
+          </span>
+        </a>
+        <span class="bio-kicker">ARCHIVO 40</span>
+      </div>
+
+      <p class="bio-kicker">EMPIEZA POR AQUÍ</p>
+      <h1 class="bio-title">Elige por dónde <em>entrar.</em></h1>
+      <p class="bio-lead">Dos puertas: el programa de 40 días para reconstruir tu oferta, tu precio y tu acceso; o el Códice gratuito para entender el marco.</p>
+
+      <a class="bio-card bio-card--product" href="../40/venta/">
+        <span class="bio-card__tag bio-card__tag--red">Cohorte fundadora · 20 cupos</span>
+        <h2>Expediente 40</h2>
+        <p>40 días para dejar de competir por precio. Una misión diaria, un caso real y una decisión. App con audios, bonos y comunidad.</p>
+        <div class="bio-card__meta"><span>40 días</span><span>App + audios</span><span>COP 79.000</span></div>
+        <span class="bio-card__cta">Ver el programa <span aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="bio-card" href="../codice/">
+        <span class="bio-card__tag">Gratis · 10 páginas</span>
+        <h2>Códice de Posicionamiento Premium</h2>
+        <p>El marco para entender precio, escasez, acceso y pertenencia. Descarga directa, sin registro.</p>
+        <span class="bio-card__cta bio-card__cta--ghost">Abrir el Códice <span aria-hidden="true">→</span></span>
+      </a>
+
+      <p class="bio-foot">
+        <a href="https://www.youtube.com/@Expediente%C3%89lite" target="_blank" rel="noopener">YouTube</a> ·
+        <a href="../expedientes/">Expedientes</a> ·
+        <a href="../privacidad/">Privacidad</a><br>
+        Expediente Élite · Leart Group
+      </p>
+    </div>
+  </main>
+</body>
+</html>
