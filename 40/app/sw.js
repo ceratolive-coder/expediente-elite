@@ -2,7 +2,7 @@
    Guarda la interfaz para abrir sin conexión; el contenido se intenta
    actualizar en red y, si no hay red, se usa la última copia. */
 
-const CACHE = "expediente40-v0.1";
+const CACHE = "expediente40-v0.2";
 const SHELL = [
   "./",
   "./index.html",
@@ -10,7 +10,6 @@ const SHELL = [
   "./app.js",
   "./manifest.webmanifest",
   "./data/days.json",
-  "./data/codes.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png"
 ];

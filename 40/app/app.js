@@ -5,7 +5,11 @@
   "use strict";
 
   const STORAGE_KEY = "expediente40:v1";
-  const ACCESS_KEY = "expediente40:access";
+  const ACCESS_KEY = "expediente40:access:v2";
+  const OLD_ACCESS_KEY = "expediente40:access";
+  const DEVICE_KEY = "expediente40:device";
+  const SUPABASE_URL = "https://awehcozrsslbxazqmkpo.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_VlGZzHSlz1Twnw8Ck24f0Q_oSXwhlzq";
   const WHATSAPP_URL = "https://chat.whatsapp.com/LAghv2UEDrnHvbUw3aBIl1"; // comunidad Expediente 40
   const TOTAL_DAYS = 40;
 
@@ -72,7 +76,6 @@
   let state = loadState();
   let openDay = null;
   let installPrompt = null;
-  let codes = {};
   let entitlements = { protocol: false, kit: false };
   let accessCode = null;
 
@@ -486,27 +489,101 @@
     return String(value || "").trim().toUpperCase().replace(/\s+/g, "");
   }
 
-  async function sha256Hex(value) {
-    const bytes = new TextEncoder().encode(value);
-    const digest = await crypto.subtle.digest("SHA-256", bytes);
-    return Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, "0")).join("");
+  function getDeviceId() {
+    let id = null;
+    try { id = localStorage.getItem(DEVICE_KEY); } catch (e) {}
+    if (!id) {
+      id = (typeof crypto !== "undefined" && crypto.randomUUID)
+        ? crypto.randomUUID()
+        : "dev-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 12);
+      try { localStorage.setItem(DEVICE_KEY, id); } catch (e) {}
+    }
+    return id;
   }
 
-  async function validateCode(value) {
-    const code = normalizeCode(value);
-    if (!code) return null;
-    const hash = await sha256Hex(code);
-    const entry = codes[hash];
-    if (!entry) return null;
-    return { code, protocol: !!entry.protocol, kit: !!entry.kit };
+  function readSession() {
+    try {
+      const raw = localStorage.getItem(ACCESS_KEY);
+      if (!raw) return null;
+      const session = JSON.parse(raw);
+      return session && session.code ? session : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function saveSession(access) {
+    try {
+      localStorage.setItem(ACCESS_KEY, JSON.stringify({ code: access.code, email: access.email || "" }));
+      localStorage.removeItem(OLD_ACCESS_KEY);
+    } catch (e) {}
+  }
+
+  function clearSession() {
+    try {
+      localStorage.removeItem(ACCESS_KEY);
+      localStorage.removeItem(OLD_ACCESS_KEY);
+    } catch (e) {}
+  }
+
+  async function callAccessRpc(name, payload) {
+    let response;
+    try {
+      response = await fetch(`${SUPABASE_URL}/rest/v1/rpc/${name}`, {
+        method: "POST",
+        headers: {
+          "apikey": SUPABASE_KEY,
+          "Authorization": `Bearer ${SUPABASE_KEY}`,
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify(payload)
+      });
+    } catch (error) {
+      throw new Error("No pude conectar con el servidor. Revisa tu conexión e inténtalo de nuevo.");
+    }
+    let result = null;
+    try { result = await response.json(); } catch (e) {}
+    if (!response.ok) {
+      throw new Error((result && result.message) || "No pude verificar el acceso. Inténtalo de nuevo.");
+    }
+    return result || {};
+  }
+
+  async function redeemAccess(code, email) {
+    const normalizedCode = normalizeCode(code);
+    const normalizedEmail = String(email || "").trim().toLowerCase();
+    const result = await callAccessRpc("redeem_access", {
+      p_code: normalizedCode,
+      p_email: normalizedEmail,
+      p_device: getDeviceId()
+    });
+    if (!result.ok) throw new Error(result.message || "No pude activar tu acceso.");
+    return {
+      code: normalizedCode,
+      email: normalizedEmail,
+      protocol: !!result.protocol,
+      kit: !!result.kit
+    };
+  }
+
+  async function verifyAccess(session) {
+    const result = await callAccessRpc("verify_access", {
+      p_code: session.code,
+      p_device: getDeviceId()
+    });
+    if (!result.ok) throw new Error(result.message || "No pude verificar tu acceso.");
+    return {
+      code: session.code,
+      email: session.email || "",
+      protocol: !!result.protocol,
+      kit: !!result.kit
+    };
   }
 
   function applyAccess(access, persist) {
     entitlements = { protocol: !!access.protocol, kit: !!access.kit };
     accessCode = access.code;
-    if (persist) {
-      try { localStorage.setItem(ACCESS_KEY, access.code); } catch (e) {}
-    }
+    if (persist) saveSession(access);
     const gate = document.getElementById("access-gate");
     if (gate) gate.hidden = true;
     renderHome();
@@ -520,8 +597,12 @@
     gate.hidden = false;
     const error = document.getElementById("gate-error");
     if (error) error.textContent = message || "";
-    const input = document.getElementById("gate-code");
-    if (input && !message) input.focus();
+    const emailInput = document.getElementById("gate-email");
+    const codeInput = document.getElementById("gate-code");
+    if (!message) {
+      const target = (emailInput && !emailInput.value) ? emailInput : codeInput;
+      if (target) target.focus();
+    }
   }
 
   function wireEvents() {
@@ -532,18 +613,44 @@
     if (gateForm) {
       gateForm.addEventListener("submit", async (event) => {
         event.preventDefault();
-        const input = document.getElementById("gate-code");
-        const access = await validateCode(input ? input.value : "");
-        if (!access) {
-          showGate("Ese código no es válido. Revisa que esté completo o escríbenos.");
+        const emailInput = document.getElementById("gate-email");
+        const codeInput = document.getElementById("gate-code");
+        const email = emailInput ? emailInput.value.trim() : "";
+        const code = normalizeCode(codeInput ? codeInput.value : "");
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+          showGate("Escribe el correo con el que compraste.");
+          if (emailInput) emailInput.focus();
           return;
         }
-        applyAccess(access, true);
+        if (!code) {
+          showGate("Escribe tu código de acceso.");
+          if (codeInput) codeInput.focus();
+          return;
+        }
+        const submitBtn = gateForm.querySelector('button[type="submit"]');
+        const original = submitBtn ? submitBtn.innerHTML : "";
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Validando…";
+        }
+        try {
+          const access = await redeemAccess(code, email);
+          applyAccess(access, true);
+        } catch (error) {
+          showGate(error.message || "No pude activar tu acceso. Inténtalo de nuevo.");
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = original;
+          }
+        }
       });
-      const gateInput = document.getElementById("gate-code");
-      if (gateInput) gateInput.addEventListener("input", () => {
-        const error = document.getElementById("gate-error");
-        if (error) error.textContent = "";
+      ["gate-email", "gate-code"].forEach((id) => {
+        const input = document.getElementById(id);
+        if (input) input.addEventListener("input", () => {
+          const error = document.getElementById("gate-error");
+          if (error) error.textContent = "";
+        });
       });
     }
     document.getElementById("continue-btn").addEventListener("click", () => {
@@ -600,10 +707,7 @@
   async function boot() {
     wireEvents();
     try {
-      const [response, codesResponse] = await Promise.all([
-        fetch("data/days.json", { cache: "no-store" }),
-        fetch("data/codes.json", { cache: "no-store" })
-      ]);
+      const response = await fetch("data/days.json", { cache: "no-store" });
       if (!response.ok) throw new Error("No se pudo cargar el contenido.");
       data = await response.json();
       data.days.forEach((day) => {
@@ -611,20 +715,22 @@
         day.phaseName = phase ? phase.name : "";
         dayMap.set(day.day, day);
       });
-      if (codesResponse.ok) {
-        const codeData = await codesResponse.json();
-        codes = codeData.codes || {};
+      const saved = readSession();
+      let access = null;
+      let gateMessage = "";
+      if (saved) {
+        try {
+          access = await verifyAccess(saved);
+        } catch (error) {
+          clearSession();
+          gateMessage = error.message || "Vuelve a ingresar tu correo y tu código.";
+        }
       }
-      let saved = null;
-      try { saved = localStorage.getItem(ACCESS_KEY); } catch (e) {}
-      const access = saved ? await validateCode(saved) : null;
       if (access) {
         applyAccess(access, false);
       } else {
-        if (saved) {
-          try { localStorage.removeItem(ACCESS_KEY); } catch (e) {}
-        }
-        showGate();
+        if (!saved) clearSession();
+        showGate(gateMessage);
       }
       registerServiceWorker();
     } catch (error) {

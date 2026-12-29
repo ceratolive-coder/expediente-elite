@@ -23,14 +23,16 @@
       </div>
       <p class="kicker">ACCESO · ARCHIVO 40</p>
       <h1 id="gate-title">Tu <em>expediente</em><br>empieza aquí.</h1>
-      <p class="lead">Ingresa el código que recibiste después de tu compra. Es personal y te da acceso a la app, los bonos y la comunidad.</p>
+      <p class="lead">Ingresa el correo con el que compraste y tu código personal. El acceso queda vinculado a este dispositivo.</p>
       <form id="gate-form" class="gate__form" novalidate>
+        <label for="gate-email">Correo de compra</label>
+        <input id="gate-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="tucorreo@correo.com" aria-describedby="gate-error">
         <label for="gate-code">Código de acceso</label>
         <input id="gate-code" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="E40-..." aria-describedby="gate-error">
         <button class="btn btn--gold btn--full" type="submit">Abrir mi archivo <span class="btn__arrow">↗</span></button>
         <p id="gate-error" class="gate__error" role="alert"></p>
       </form>
-      <p class="gate__help">¿Aún no tienes acceso? <a href="../venta/">Conoce Expediente 40</a>.</p>
+      <p class="gate__help">Tu código es personal y se activa en un dispositivo. Si cambias de equipo, escríbenos. ¿Aún no tienes acceso? <a href="../venta/">Conoce Expediente 40</a>.</p>
     </div>
   </div>
 
